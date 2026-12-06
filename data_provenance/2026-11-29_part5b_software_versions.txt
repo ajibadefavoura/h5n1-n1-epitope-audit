@@ -1,0 +1,28 @@
+Part 5B Software Stack Provenance
+=================================
+Local M1 Mac (Step 6 Trees) Live Environment
+============================================
+IQ-TREE version 3.1.4 for MacOS ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Usage for FastTree version 2.2.0 Double precision:
+  FastTree protein_alignment > tree
+Python 3.12.16
+Biopython 1.88, pandas 3.1.1, openpyxl 3.1.5
+
+Colab (Steps 7 & 9 ASR/Figures) Live Environment
+------------------------------------------------
+Python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+  biopython==1.88
+  geopandas==1.2.0
+  legacy-cgi==2.6.4
+  matplotlib-inline==0.2.2
+  matplotlib-venn==1.1.2
+  matplotlib==3.10.0
+  openpyxl==3.1.5
+  pandas-datareader==0.11.1
+  pandas-gbq==0.30.0
+  pandas-stubs==2.2.3.250527
+  pandas==2.2.3
+  pastml==1.9.52
+  phylo-treetime==0.12.1
+  sklearn-pandas==2.2.0

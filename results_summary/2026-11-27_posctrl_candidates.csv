@@ -1,0 +1,5 @@
+pos_N,wt_N,pos_X,wt_X,pos_T,wt_T,rsa_N,ca_dist_fab_A,cb_dist_fab_A,cos_to_fab,wt_N_min_fab_A,wt_T_min_fab_A,posT_already_ST,faces_fab,approx_ca_cb_ok
+198,ASP,199,ASN,200,GLY,0.336,4.33,3.21,0.353,3.21,6.46,False,True,True
+431,PRO,432,LYS,433,GLU,0.626,5.35,3.97,0.929,3.04,8.76,False,True,True
+246,SER,247,ASN,248,GLY,0.366,2.84,2.93,0.208,2.04,4.82,False,False,False
+245,PRO,246,SER,247,ASN,0.31,3.39,4.08,-0.266,3.39,2.3,False,False,False

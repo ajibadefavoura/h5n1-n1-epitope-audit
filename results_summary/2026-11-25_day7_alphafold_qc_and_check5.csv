@@ -1,0 +1,7 @@
+model_id,cif_file,ptm,iptm,ranking_score,fraction_disordered,has_clash,chain_ptm,tetramer_rmsd_vs_6Q23_A
+B313_WT,fold_b313_wt_tetramer_ca_model_0.cif,0.97,0.96,0.96,0.0,0.0,"[0.96, 0.96, 0.96, 0.96, None, None, None, None]",
+CTRL_6Q23,fold_ctrl_6q23_tetramer_ca_model_0.cif,0.96,0.96,0.96,0.0,0.0,"[0.95, 0.95, 0.95, 0.95, None, None, None, None]",0.299
+CTRL_6Q23_S364N_BENCH,fold_ctrl_6q23_s364n_bench_tetramer_ca_model_0.cif,0.96,0.95,0.96,0.0,0.0,"[0.95, 0.95, 0.95, 0.95, None, None, None, None]",
+D11_K143N_ISO,fold_d11_k143n_iso_tetramer_ca_model_0.cif,0.97,0.96,0.96,0.0,0.0,"[0.96, 0.96, 0.96, 0.96, None, None, None, None]",
+D11_N269NEG_ISO,fold_d11_n269neg_iso_tetramer_ca_model_0.cif,0.97,0.96,0.96,0.0,0.0,"[0.96, 0.96, 0.96, 0.96, None, None, None, None]",
+D11_N269POS_WT,fold_d11_n269pos_wt_tetramer_ca_model_0.cif,0.97,0.96,0.96,0.0,0.0,"[0.96, 0.96, 0.96, 0.96, None, None, None, None]",

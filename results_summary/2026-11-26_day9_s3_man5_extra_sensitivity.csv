@@ -1,0 +1,4 @@
+complex_file,model_tag,model_id,glycan_type,antibody,transfer_status,n_footprint_residues,footprint_sasa_naked_A2,footprint_sasa_glyco_A2,delta_sasa_buried_A2,pct_footprint_sasa_buried,in_paired_null_baseline,is_extra_s3_man5
+CTRL_6Q23_NULL_S3_Man5_c1__1G01_complex.pdb,CTRL_6Q23_NULL_S3_Man5_c1,CTRL_6Q23_NULL_S3,Man5,1G01,direct_N1,25,1300.7,1300.7,0.0,0.0,False,True
+CTRL_6Q23_NULL_S3_Man5_c1__FNI9_complex.pdb,CTRL_6Q23_NULL_S3_Man5_c1,CTRL_6Q23_NULL_S3,Man5,FNI9,direct_N1,22,1218.6,1218.6,0.0,0.0,False,True
+CTRL_6Q23_NULL_S3_Man5_c1__Z2B3_complex.pdb,CTRL_6Q23_NULL_S3_Man5_c1,CTRL_6Q23_NULL_S3,Man5,Z2B3,transferred_from_N9,18,1138.7,1133.8,4.8,0.42,False,True

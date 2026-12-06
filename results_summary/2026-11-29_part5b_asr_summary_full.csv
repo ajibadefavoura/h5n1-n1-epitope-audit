@@ -1,0 +1,149 @@
+dataset_tag,lineage,seed,n_tips,tree_variant,trait,transition_dir,pastml_ingroup_MRCA,pastml_gains_def,pastml_losses_def,pastml_ambig_edges,pars_acctran_gains,pars_deltran_gains,pars_soft_min_changes,gain_cluster_sizes_top5,loss_tips_sample,treetime_ingroup_MRCA,treetime_gains,treetime_losses
+am4N1_TrackA_strat_s101,am4N1,101,1000,fasttree,aa271_grp,P->S,P,3,4,0,1,3,11,"[584, 1, 1]","['YDJ20121.1', 'YDJ20817.1', 'YDJ20709.1', 'YDB49362.1', 'YDD17150.1']",SKIPPED,,
+am4N1_TrackA_strat_s101,am4N1,101,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,3,9,0,1,3,12,"[577, 1, 1]","['YEV44366.1', 'YEV15128.1', 'YDZ86967.1', 'YGM35010.1', 'YDD15350.1']",SKIPPED,,
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_full,aa271_grp,P->S,P,3,4,0,3,3,11,"[584, 1, 1]","['YFY83903.1', 'XQF05948.1', 'YFY82487.1', 'YFY82511.1', 'XQF05924.1']",P,3.0,4.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,3,9,0,3,3,12,"[577, 1, 1]","['YFY83903.1', 'XQF05948.1', 'YFY82487.1', 'YFY82511.1', 'XQF05924.1']",N269_neg,3.0,9.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_full,aa269_grp,N->non_N,N,6,0,0,6,6,6,"[4, 4, 2, 1, 1]",[],N,6.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_full,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb70,aa271_grp,P->S,P/S,33,3,2,33,33,7,"[516, 16, 7, 4, 4]","['YEI27088.1', 'YDD17150.1', 'YDB49362.1', 'YDJ20121.1', 'YDM84584.1']",P,33.0,2.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg/N269_pos,33,8,2,33,33,5,"[509, 16, 7, 4, 4]","['YFQ91388.1', 'YDO03387.1', 'YEI27088.1', 'YDD17150.1', 'YDB49362.1']",N269_neg,33.0,7.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb70,aa269_grp,N->non_N,N,6,0,0,6,6,5,"[4, 4, 2, 1, 1]",[],N,6.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb70,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,P,39,2,0,39,39,4,"[516, 16, 5, 4, 4]","['YEI27088.1', 'YDD17150.1', 'YDB49362.1', 'YDJ20121.1', 'YDM84584.1']",P,39.0,2.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_neg/N269_pos,39,12,6,39,39,3,"[509, 16, 5, 4, 4]","['YFQ91388.1', 'YDO03387.1', 'YDD15350.1', 'YFQ91400.1', 'YFQ91424.1']",N269_neg,39.0,12.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95_alrt80,aa269_grp,N->non_N,N,10,0,0,10,10,4,"[3, 2, 1, 1, 1]",[],N,10.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95_alrt80,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95,aa271_grp,P->S,P,36,2,0,36,36,4,"[516, 16, 6, 4, 4]","['YEI27088.1', 'YDD17150.1', 'YDB49362.1', 'YDJ20121.1', 'YDM84584.1']",P,36.0,2.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_neg/N269_pos,36,10,6,36,36,3,"[509, 16, 6, 4, 4]","['YFQ91388.1', 'YDO03387.1', 'YFQ91400.1', 'YFQ91424.1', 'YFQ91412.1']",N269_neg,36.0,10.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95,aa269_grp,N->non_N,N,8,0,3,9,9,5,"[2, 1, 1, 1, 1]",[],N,9.0,0.0
+am4N1_TrackA_strat_s101,am4N1,101,1000,iqtree_ufb95,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s13,am4N1,13,1000,fasttree,aa271_grp,P->S,P,1,2,0,1,1,8,[595],"['YDD16454.1', 'YEO13318.1', 'YEO13385.1', 'YEV84770.1', 'YEI27088.1']",SKIPPED,,
+am4N1_TrackA_strat_s13,am4N1,13,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,10,0,2,1,11,[582],"['YEV84806.1', 'YDD20607.1', 'YDD15722.1', 'YDU99047.1', 'YFQ91412.1']",SKIPPED,,
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,fasttree,aa271_grp,P->S,P,2,2,0,1,2,7,"[613, 1]","['YDD16454.1', 'YDD20487.1', 'YEO13318.1', 'YDJ19881.1', 'YDJ20757.1']",SKIPPED,,
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,9,0,3,2,11,"[594, 1]","['YEV14732.1', 'YDZ56001.1', 'YDU98807.1', 'YDZ86967.1', 'YDZ86379.1']",SKIPPED,,
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_full,aa271_grp,P->S,P,1,5,0,1,1,9,[614],"['YDD16454.1', 'YDD20487.1', 'YEO13318.1', 'YDD16478.1', 'YDD17462.1']",P,1.0,5.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,1,12,0,1,1,13,[595],"['YDD16454.1', 'YDD20487.1', 'YEO13318.1', 'YDU97247.1', 'YDD15722.1']",N269_neg,1.0,12.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_full,aa269_grp,N->non_N,N,8,0,0,8,8,8,"[10, 5, 4, 2, 1]",[],N,8.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_full,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb70,aa271_grp,P->S,P/S,29,2,5,29,29,7,"[531, 21, 8, 7, 7]","['YDD16454.1', 'YDD20487.1', 'YEO13318.1', 'YDJ19881.1', 'YDD16478.1']",P,29.0,2.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg/N269_pos,29,8,5,29,30,8,"[513, 21, 8, 7, 6]","['YDD16454.1', 'YDD20487.1', 'YEO13318.1', 'YDZ55941.1', 'YDO03495.1']",N269_neg,29.0,9.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb70,aa269_grp,N->non_N,N,8,0,0,8,8,6,"[10, 5, 4, 2, 1]",[],N,8.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb70,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,S,260,2,0,1,1,2,"[99, 30, 26, 21, 20]","['QHC83155.1', 'QGR25168.1', 'QGR25198.1', 'QHD44356.1', 'QGR25193.1']",P,1.0,109.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_pos,249,2,3,1,1,2,"[99, 30, 26, 21, 20]","['QHC83155.1', 'QGR25168.1', 'QGR25198.1', 'QHD44356.1', 'QGR25193.1']",N269_neg,1.0,124.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95_alrt80,aa269_grp,N->non_N,N,14,0,0,14,14,4,"[7, 4, 3, 1, 1]",[],N,14.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95_alrt80,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95,aa271_grp,P->S,S,232,2,0,1,1,2,"[99, 30, 26, 21, 20]","['QHC83155.1', 'QGR25168.1', 'QGR25198.1', 'QHD44356.1', 'QGR25193.1']",P,1.0,102.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_pos,221,2,5,1,1,2,"[99, 30, 26, 21, 20]","['QHC83155.1', 'QGR25168.1', 'QGR25198.1', 'QHD44356.1', 'QGR25193.1']",N269_neg,1.0,116.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95,aa269_grp,N->non_N,N,14,0,0,14,14,5,"[7, 4, 3, 1, 1]",[],N,14.0,0.0
+am4N1_TrackA_strat_s2026,am4N1,2026,1000,iqtree_ufb95,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s29,am4N1,29,1000,fasttree,aa271_grp,P->S,P,1,2,0,1,1,5,[593],"['YDJ19881.1', 'YDJ20625.1', 'YDM83792.1', 'YDD17282.1', 'YDU97499.1']",SKIPPED,,
+am4N1_TrackA_strat_s29,am4N1,29,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,7,0,1,1,8,[588],"['YDJ19881.1', 'YDJ20625.1', 'YDM83792.1', 'YDD17282.1', 'YDU97499.1']",SKIPPED,,
+am4N1_TrackA_strat_s42,am4N1,42,1000,fasttree,aa271_grp,P->S,P,1,2,0,1,1,6,[588],"['YDJ19737.1', 'YCO71218.1', 'YDJ20085.1', 'YDD17558.1', 'YDB47718.1']",P,1.0,2.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,9,0,2,1,10,[579],"['YDJ19737.1', 'YCO71218.1', 'YDJ20085.1', 'YDD17558.1', 'YDB47718.1']",N269_neg,1.0,9.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_full,aa271_grp,P->S,P,2,2,0,2,2,7,"[587, 1]","['YDZ86823.1', 'YDZ86883.1', 'YEV84830.1', 'YEV14588.1', 'YDJ19737.1']",P,2.0,2.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,2,9,0,2,2,11,"[578, 1]","['YEV15176.1', 'YDZ86823.1', 'YDZ86883.1', 'YEV84830.1', 'YEV14588.1']",N269_neg,2.0,9.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_full,aa269_grp,N->non_N,N,6,0,0,6,6,6,"[5, 4, 1, 1, 1]",[],N,6.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_full,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb70,aa271_grp,P->S,P,1,64,0,1,1,5,[588],"['YGT43031.1', 'XQF07628.1', 'YCK16778.1', 'XKV10638.1', 'YCQ95444.1']",P,1.0,64.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg,1,71,3,1,1,6,[579],"['YGT43031.1', 'XQF07628.1', 'YCK16778.1', 'XKV10638.1', 'YCQ95444.1']",N269_neg,1.0,72.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb70,aa269_grp,N->non_N,N,6,0,0,6,6,4,"[5, 4, 1, 1, 1]",[],N,6.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb70,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,S,292,1,8,1,1,2,"[28, 24, 22, 22, 18]","['UEQ35386.1', 'QKX64985.1', 'QKX64901.1', 'QKX64913.1', 'QKX64937.1']",P,1.0,80.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_neg,1,90,0,1,1,1,[579],"['YGT43031.1', 'XQF07628.1', 'YCK16778.1', 'XKV10638.1', 'YCQ95444.1']",N269_neg,1.0,90.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95_alrt80,aa269_grp,N->non_N,N,7,0,0,7,7,1,"[5, 3, 1, 1, 1]",[],N,7.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95_alrt80,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95,aa271_grp,P->S,P,1,76,0,1,1,2,[588],"['YGT43031.1', 'XQF07628.1', 'YCK16778.1', 'XKV10638.1', 'YCQ95444.1']",P,1.0,76.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_neg,1,84,3,1,1,2,[579],"['YGT43031.1', 'XQF07628.1', 'YCK16778.1', 'XKV10638.1', 'YCQ95444.1']",N269_neg,1.0,85.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95,aa269_grp,N->non_N,N,6,0,0,6,6,2,"[5, 4, 1, 1, 1]",[],N,6.0,0.0
+am4N1_TrackA_strat_s42,am4N1,42,1000,iqtree_ufb95,aa270_grp,A->P,A (invariant),0,0,0,0,0,0,[],[],A (invariant),0.0,0.0
+am4N1_TrackA_strat_s55,am4N1,55,1000,fasttree,aa271_grp,P->S,P,2,2,0,2,2,5,"[592, 4]","['YDJ20817.1', 'YDJ20085.1', 'YDB49362.1', 'YDJ19737.1', 'YDM84584.1']",SKIPPED,,
+am4N1_TrackA_strat_s55,am4N1,55,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,9,0,2,2,11,"[584, 4]","['YDZ86379.1', 'YEV14732.1', 'YDJ20817.1', 'YDJ20085.1', 'YDB49362.1']",SKIPPED,,
+am4N1_TrackA_strat_s77,am4N1,77,1000,fasttree,aa271_grp,P->S,P,1,5,0,1,1,8,[607],"['YDD20439.1', 'YDD16454.1', 'YEV15536.1', 'YDU98015.1', 'YEV84014.1']",SKIPPED,,
+am4N1_TrackA_strat_s77,am4N1,77,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,13,0,2,1,14,[596],"['YEV15176.1', 'YDZ56001.1', 'YDZ86391.1', 'YDD20607.1', 'YDU97235.1']",SKIPPED,,
+am4N1_TrackA_strat_s7,am4N1,7,1000,fasttree,aa271_grp,P->S,P,2,2,0,1,2,8,"[606, 1]","['YEO13385.1', 'YEV84770.1', 'YDD20487.1', 'YDD20439.1', 'YDO03759.1']",SKIPPED,,
+am4N1_TrackA_strat_s7,am4N1,7,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,3,8,0,3,3,11,"[591, 1, 1]","['YGM34950.1', 'YDZ86379.1', 'YGT41209.1', 'YDO03495.1', 'YDD17582.1']",SKIPPED,,
+am4N1_TrackA_strat_s88,am4N1,88,1000,fasttree,aa271_grp,P->S,P,2,2,0,2,2,7,"[592, 1]","['YEV84062.1', 'YDJ20709.1', 'YDU98183.1', 'YEV15536.1', 'YDB48654.1']",SKIPPED,,
+am4N1_TrackA_strat_s88,am4N1,88,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,12,0,2,2,14,"[577, 1]","['YHI49556.1', 'YGY47190.1', 'YHI49472.1', 'YHB69003.1', 'YHI49568.1']",SKIPPED,,
+am4N1_TrackA_strat_s99,am4N1,99,1000,fasttree,aa271_grp,P->S,P,1,2,0,1,1,7,[589],"['YEO13318.1', 'YEV84770.1', 'YDD16454.1', 'YDM84680.1', 'YDJ20625.1']",SKIPPED,,
+am4N1_TrackA_strat_s99,am4N1,99,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,10,0,2,1,11,[579],"['YEO13318.1', 'YEV84770.1', 'YDD16454.1', 'YEV16652.1', 'YEV84806.1']",SKIPPED,,
+am4N1_TrackB_K143N_s101,am4N1,101,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,8,0,0,8,8,8,"[55, 18, 5, 2, 1]",[],SKIPPED,,
+am4N1_TrackB_K143N_s101,am4N1,101,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,8,0,0,8,8,8,"[55, 18, 5, 2, 1]",[],K143N_neg,8.0,0.0
+am4N1_TrackB_K143N_s101,am4N1,101,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,10,0,0,10,10,8,"[49, 18, 5, 4, 2]",[],K143N_neg,10.0,0.0
+am4N1_TrackB_K143N_s101,am4N1,101,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,6,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s101,am4N1,101,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,7,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s2026,am4N1,2026,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,12,"[49, 18, 5, 2, 2]",[],SKIPPED,,
+am4N1_TrackB_K143N_s2026,am4N1,2026,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,12,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s2026,am4N1,2026,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,9,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s2026,am4N1,2026,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,5,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s2026,am4N1,2026,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,5,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s42,am4N1,42,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,10,0,0,10,10,10,"[49, 18, 5, 4, 2]",[],K143N_neg,10.0,0.0
+am4N1_TrackB_K143N_s42,am4N1,42,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,9,0,0,9,9,9,"[49, 18, 6, 5, 2]",[],K143N_neg,9.0,0.0
+am4N1_TrackB_K143N_s42,am4N1,42,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,12,0,0,12,12,8,"[49, 18, 5, 2, 2]",[],K143N_neg,12.0,0.0
+am4N1_TrackB_K143N_s42,am4N1,42,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,14,0,0,14,14,5,"[49, 18, 2, 2, 2]",[],K143N_neg,14.0,0.0
+am4N1_TrackB_K143N_s42,am4N1,42,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,14,0,0,14,14,5,"[49, 18, 2, 2, 2]",[],K143N_neg,14.0,0.0
+ea1N1_TrackA_strat_s101,ea1N1,101,1000,fasttree,aa271_grp,P->S,P,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s101,ea1N1,101,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s13,ea1N1,13,1000,fasttree,aa271_grp,P->S,P (invariant),0,0,0,0,0,0,[],[],P (invariant),0.0,0.0
+ea1N1_TrackA_strat_s13,ea1N1,13,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg (invariant),0,0,0,0,0,0,[],[],N269_neg (invariant),0.0,0.0
+ea1N1_TrackA_strat_s2026,ea1N1,2026,1000,fasttree,aa271_grp,P->S,P,1,0,0,1,1,1,[2],[],SKIPPED,,
+ea1N1_TrackA_strat_s2026,ea1N1,2026,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,0,0,1,1,1,[2],[],SKIPPED,,
+ea1N1_TrackA_strat_s29,ea1N1,29,1000,fasttree,aa271_grp,P->S,P,0,0,0,0,0,1,[],[],SKIPPED,,
+ea1N1_TrackA_strat_s29,ea1N1,29,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,0,0,1,1,1,[1],[],SKIPPED,,
+ea1N1_TrackA_strat_s42,ea1N1,42,1000,fasttree,aa271_grp,P->S,P (invariant),0,0,0,0,0,0,[],[],P (invariant),0.0,0.0
+ea1N1_TrackA_strat_s42,ea1N1,42,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg (invariant),0,0,0,0,0,0,[],[],N269_neg (invariant),0.0,0.0
+ea1N1_TrackA_strat_s55,ea1N1,55,1000,fasttree,aa271_grp,P->S,P,1,0,0,1,1,1,[1],[],SKIPPED,,
+ea1N1_TrackA_strat_s55,ea1N1,55,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,0,0,1,1,1,[1],[],SKIPPED,,
+ea1N1_TrackA_strat_s77,ea1N1,77,1000,fasttree,aa271_grp,P->S,P,0,0,0,0,0,1,[],[],SKIPPED,,
+ea1N1_TrackA_strat_s77,ea1N1,77,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg (invariant),0,0,0,0,0,0,[],[],N269_neg (invariant),0.0,0.0
+ea1N1_TrackA_strat_s7,ea1N1,7,1000,fasttree,aa271_grp,P->S,P,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s7,ea1N1,7,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s88,ea1N1,88,1000,fasttree,aa271_grp,P->S,P,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s88,ea1N1,88,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,2,0,0,2,2,2,"[1, 1]",[],SKIPPED,,
+ea1N1_TrackA_strat_s99,ea1N1,99,1000,fasttree,aa271_grp,P->S,P,1,0,0,1,1,1,[1],[],SKIPPED,,
+ea1N1_TrackA_strat_s99,ea1N1,99,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,1,0,0,1,1,1,[1],[],SKIPPED,,
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,fasttree,aa271_grp,P->S,P,5,0,0,3,3,5,"[9, 9, 2, 2, 1]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,6,0,0,4,4,4,"[9, 9, 2, 2, 1]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_full,aa271_grp,P->S,P,3,0,0,3,3,5,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb70,aa271_grp,P->S,P,3,0,0,3,3,5,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,P,4,0,0,4,4,5,"[12, 9, 1, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,4,"[12, 9, 1, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,3,0,0,3,3,2,"[2, 2, 1]",[],K143N_neg,3.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95,aa271_grp,P->S,P,3,0,0,3,3,5,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s101,ea1N1,101,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,fasttree,aa271_grp,P->S,P,5,0,0,3,3,4,"[9, 9, 2, 2, 1]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,6,0,0,4,4,4,"[9, 9, 2, 2, 1]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],SKIPPED,,
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_full,aa271_grp,P->S,P,3,0,0,3,3,4,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb70,aa271_grp,P->S,P,3,0,0,3,3,4,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,P,4,0,0,4,4,3,"[12, 9, 1, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,3,"[12, 9, 1, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,3,0,0,3,3,2,"[2, 2, 1]",[],K143N_neg,3.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95,aa271_grp,P->S,P,3,0,0,3,3,4,"[12, 9, 2]",[],P,3.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_neg,4,0,0,4,4,4,"[12, 9, 2, 1]",[],N269_neg,4.0,0.0
+ea1N1_TrackB_enriched_s2026,ea1N1,2026,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,fasttree,aa271_grp,P->S,P,5,0,0,4,4,5,"[9, 9, 2, 2, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,fasttree,N269_sequon,N269_neg->N269_pos,N269_neg,6,0,0,5,5,5,"[9, 9, 2, 2, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,fasttree,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_full,aa271_grp,P->S,P,4,0,0,4,4,5,"[11, 9, 2, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_full,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,5,"[11, 9, 2, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_full,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb70,aa271_grp,P->S,P,4,0,0,4,4,5,"[11, 9, 2, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb70,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,5,"[11, 9, 2, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb70,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95_alrt80,aa271_grp,P->S,P,4,0,0,4,4,4,"[11, 9, 2, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95_alrt80,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,4,"[11, 9, 2, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95_alrt80,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95,aa271_grp,P->S,P,4,0,0,4,4,5,"[11, 9, 2, 1]",[],P,4.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95,N269_sequon,N269_neg->N269_pos,N269_neg,5,0,0,5,5,5,"[11, 9, 2, 1, 1]",[],N269_neg,5.0,0.0
+ea1N1_TrackB_enriched_s42,ea1N1,42,1000,iqtree_ufb95,K143N_state,K143N_neg->K143N_pos,K143N_neg,2,0,0,2,2,2,"[3, 2]",[],K143N_neg,2.0,0.0

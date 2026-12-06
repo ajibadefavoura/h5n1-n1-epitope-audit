@@ -1,0 +1,227 @@
+[
+  {
+    "id": "Panel1",
+    "figure_group": "main",
+    "panel_letter": "A",
+    "title": "CTRL 6Q23 Apo + 1G01 (N146 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "1G01 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel1_CTRL_6Q23_apo_1G01_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel1_CTRL_6Q23_apo_1G01_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "146",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 0.46,
+        "n_pairs_le_2_0A": 37,
+        "n_pairs_le_2_5A": 81,
+        "n_pairs_le_3_0A": 131,
+        "clash_category": "severe_steric_clash",
+        "short_category": "severe clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel2",
+    "figure_group": "main",
+    "panel_letter": "B",
+    "title": "CTRL 6Q23 Holo + 1G01 (N146 G2F)",
+    "mode_tag": "Holo",
+    "fab_label": "1G01 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel2_CTRL_6Q23_holo_1G01_G2F_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel2_CTRL_6Q23_holo_1G01_G2F_labeled.png",
+    "sites": [
+      {
+        "asn": "146",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 2.28,
+        "n_pairs_le_2_0A": 0,
+        "n_pairs_le_2_5A": 1,
+        "n_pairs_le_3_0A": 1,
+        "clash_category": "moderate_steric_contact",
+        "short_category": "moderate contact"
+      }
+    ]
+  },
+  {
+    "id": "Panel3",
+    "figure_group": "main",
+    "panel_letter": "C",
+    "title": "D1.1 K143N Apo + 1G01 (N143 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "1G01 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel3_D11_K143N_apo_1G01_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel3_D11_K143N_apo_1G01_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "143",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 0.85,
+        "n_pairs_le_2_0A": 9,
+        "n_pairs_le_2_5A": 17,
+        "n_pairs_le_3_0A": 27,
+        "clash_category": "severe_steric_clash",
+        "short_category": "severe clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel4",
+    "figure_group": "main",
+    "panel_letter": "D",
+    "title": "D1.1 K143N Holo + 1G01 (N143 G2F)",
+    "mode_tag": "Holo",
+    "fab_label": "1G01 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel4_D11_K143N_holo_1G01_G2F_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel4_D11_K143N_holo_1G01_G2F_labeled.png",
+    "sites": [
+      {
+        "asn": "143",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 4.68,
+        "n_pairs_le_2_0A": 0,
+        "n_pairs_le_2_5A": 0,
+        "n_pairs_le_3_0A": 0,
+        "clash_category": "no_clash",
+        "short_category": "no clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel5",
+    "figure_group": "main",
+    "panel_letter": "E",
+    "title": "D1.1 N269+ Apo + 1G01 (N269 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "1G01 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel5_D11_N269POS_apo_1G01_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel5_D11_N269POS_apo_1G01_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "269",
+        "glycan_chain": "L",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 13.99,
+        "n_pairs_le_2_0A": 0,
+        "n_pairs_le_2_5A": 0,
+        "n_pairs_le_3_0A": 0,
+        "clash_category": "no_clash",
+        "short_category": "no clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel6",
+    "figure_group": "main",
+    "panel_letter": "F",
+    "title": "D1.1 N269+ Apo + Z2B3 (N146 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "Z2B3 Fab",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel6_D11_N269POS_apo_Z2B3_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel6_D11_N269POS_apo_Z2B3_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "146",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 0.53,
+        "n_pairs_le_2_0A": 104,
+        "n_pairs_le_2_5A": 177,
+        "n_pairs_le_3_0A": 271,
+        "clash_category": "severe_steric_clash",
+        "short_category": "severe clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel7",
+    "figure_group": "supp",
+    "panel_letter": "A",
+    "title": "Positive Control N198 Apo Man5 vs 1G01 Fab",
+    "mode_tag": "Apo vs Holo Fab",
+    "fab_label": "1G01 Fab (CDR-H3)",
+    "glycan": "Man5",
+    "align_rmsd_A": 0.0,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel7_Supp_POSCTRL_N198_apo_vs_1G01_Man5_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel7_Supp_POSCTRL_N198_apo_vs_1G01_Man5_labeled.png",
+    "sites": [
+      {
+        "asn": "198",
+        "glycan_chain": "K",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 0.36,
+        "n_pairs_le_2_0A": 39,
+        "n_pairs_le_2_5A": 82,
+        "n_pairs_le_3_0A": 167,
+        "clash_category": "severe_steric_clash",
+        "short_category": "severe clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel8A",
+    "figure_group": "supp",
+    "panel_letter": "B",
+    "title": "D1.1 K143N Apo + FNI9 (N143 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "FNI9 Fab (9NJ2)",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel8A_Supp_D11_K143N_apo_FNI9_N143_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel8A_Supp_D11_K143N_apo_FNI9_N143_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "143",
+        "glycan_chain": "J",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 5.61,
+        "n_pairs_le_2_0A": 0,
+        "n_pairs_le_2_5A": 0,
+        "n_pairs_le_3_0A": 0,
+        "clash_category": "no_clash",
+        "short_category": "no clash"
+      }
+    ]
+  },
+  {
+    "id": "Panel8B",
+    "figure_group": "supp",
+    "panel_letter": "C",
+    "title": "D1.1 K143N Apo + FNI9 (N269 G2F)",
+    "mode_tag": "Apo",
+    "fab_label": "FNI9 Fab (9NJ2)",
+    "glycan": "G2F",
+    "align_rmsd_A": null,
+    "clean_png": "05_results/part5_models_clashes/day9_pub_panels_clean/2026-11-28_Panel8B_Supp_D11_K143N_apo_FNI9_N269_G2F_c1_clean.png",
+    "labeled_png": "05_results/part5_models_clashes/day9_pub_panels_labeled/2026-11-28_Panel8B_Supp_D11_K143N_apo_FNI9_N269_G2F_c1_labeled.png",
+    "sites": [
+      {
+        "asn": "269",
+        "glycan_chain": "L",
+        "anchor_bond_A": 1.45,
+        "min_dist_A": 11.05,
+        "n_pairs_le_2_0A": 0,
+        "n_pairs_le_2_5A": 0,
+        "n_pairs_le_3_0A": 0,
+        "clash_category": "no_clash",
+        "short_category": "no clash"
+      }
+    ]
+  }
+]

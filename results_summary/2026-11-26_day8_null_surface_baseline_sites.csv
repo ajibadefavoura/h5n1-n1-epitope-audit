@@ -1,0 +1,5 @@
+pos_N,wt_N,pos_T,wt_T,dist_to_footprint_A,radial_dist_A,dist_to_native_sequon_A,native_ge_12A,cb_angle_to_native_deg,dist_to_other_chain_ca_A,tetramer_sasa_N_A2,interface_sasa_loss_N_A2,rsa_N,dist_err,null_id,match_group,target_dist_A
+396,ASP,398,VAL,14.84,19.33,12.56,True,88.7,10.83,65.4,0.0,0.34,0.009999999999999787,CTRL_6Q23_NULL_S1,matched_N143,14.83
+265,SER,267,GLU,15.41,21.05,12.88,True,98.0,15.65,60.1,0.0,0.39,0.5800000000000001,CTRL_6Q23_NULL_S2,matched_N143,14.83
+212,THR,214,THR,17.86,23.66,18.87,True,14.7,8.64,49.1,1.1,0.29,2.66,CTRL_6Q23_NULL_S3,matched_N269,15.2
+384,THR,386,THR,18.18,22.75,12.71,True,121.2,31.16,74.4,0.0,0.43,2.9800000000000004,CTRL_6Q23_NULL_S4,matched_N269,15.2

@@ -1,0 +1,8 @@
+part4_source_file,genoflu_na_type,genotype_1,genotype_2,alignment_start_column_zero_based,canonical_6Q23_number,n_iso_g1,g1_present_n,g1_prev,n_iso_g2,g2_present_n,g2_prev,abs_frac_diff,odds_ratio,odds_ratio_display,p_value,q_value_bh,na_type_1,na_type_2,n_iso_t1,t1_present_n,t1_prev,n_iso_t2,t2_present_n,t2_prev
+2026-11-23_sequon_genotype_fisher_by_isolate.csv,ea1,B3.13,B3.6,281,269,4937,1,0.000203,250,0,0.0,0.000203,inf,Inf (0 absent/present in g1),1.0,1.0,,,,,,,,
+2026-11-23_sequon_genotype_fisher_by_isolate.csv,am4N1,D1.1,D1.8,281,269,6068,3337,0.549934,437,413,0.94508,0.395146,0.07100610602152845,0.0710,8.383912996979467e-73,2.263656509184456e-71,,,,,,,,
+2026-11-23_sequon_na_type_fisher_by_isolate.csv,,,,281,269,,,,,,,0.598061,3936.5907806428822,3936.5908,0.0,0.0,am4N1,ea1,7050,4219,0.59844,5285,2,0.000378
+2026-11-23_sequon_na_type_fisher_by_isolate.csv,,,,281,269,,,,,,,0.59844,inf,Inf (0 absent/present in t1),3.0249530840091754e-132,8.167373326824774e-131,am4N1,ea2,7050,4219,0.59844,345,0,0.0
+2026-11-23_sequon_na_type_fisher_by_isolate.csv,,,,281,269,,,,,,,0.59844,inf,Inf (0 absent/present in t1),1.398829733972069e-279,1.3055744183739311e-278,am4N1,ea3,7050,4219,0.59844,764,0,0.0
+2026-11-23_sequon_na_type_fisher_by_isolate.csv,,,,281,269,,,,,,,0.000378,inf,Inf (0 absent/present in t1),1.0,1.0,ea1,ea2,5285,2,0.000378,345,0,0.0
+2026-11-23_sequon_na_type_fisher_by_isolate.csv,,,,281,269,,,,,,,0.000378,inf,Inf (0 absent/present in t1),1.0,1.0,ea1,ea3,5285,2,0.000378,764,0,0.0

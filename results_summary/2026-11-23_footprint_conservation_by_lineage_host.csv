@@ -1,0 +1,781 @@
+antibody,source_pdb,contact_status,canonical_6Q23_number,reference_aa,source_aa,alignment_column_zero_based,lineage,host_cat,stratum_size_flag,n_total_group,n,n_gaps,n_ambiguous,consensus,consensus_fraction,reference_aa_fraction,source_aa_fraction,entropy_bits,counts
+1G01,6Q23,direct N1,118,R,R,125,am4N1,avian,sufficient,6796,6796,0,0,R,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007164650101784223,R:6792;S:4
+1G01,6Q23,direct N1,119,E,E,126,am4N1,avian,sufficient,6796,6796,0,0,E,0.9998528546203649,0.9998528546203649,0.9998528546203649,0.0020855001515468316,D:1;E:6795
+1G01,6Q23,direct N1,150,K,K,158,am4N1,avian,sufficient,6796,6796,0,0,K,0.9920541494997057,0.9920541494997057,0.9920541494997057,0.07619848450334661,E:12;K:6742;N:38;R:3;T:1
+1G01,6Q23,direct N1,151,D,D,159,am4N1,avian,sufficient,6796,6796,0,0,D,1.0,1.0,1.0,-0.0,D:6796
+1G01,6Q23,direct N1,152,R,R,160,am4N1,avian,sufficient,6796,6796,0,0,R,0.9989699823425544,0.9989699823425544,0.9989699823425544,0.012721022064881921,G:4;I:3;R:6789
+1G01,6Q23,direct N1,156,R,R,164,am4N1,avian,sufficient,6796,6796,0,0,R,0.9989699823425544,0.9989699823425544,0.9989699823425544,0.01170621968815447,K:7;R:6789
+1G01,6Q23,direct N1,178,W,W,187,am4N1,avian,sufficient,6796,6796,0,0,W,0.9997057092407299,0.9997057092407299,0.9997057092407299,0.0038766783023354476,L:2;W:6794
+1G01,6Q23,direct N1,179,S,S,188,am4N1,avian,sufficient,6796,6796,0,0,S,1.0,1.0,1.0,-0.0,S:6796
+1G01,6Q23,direct N1,197,P,P,206,am4N1,avian,sufficient,6796,6796,0,0,P,0.9986756915832843,0.9986756915832843,0.9986756915832843,0.01587675114348496,L:1;P:6787;Q:1;S:7
+1G01,6Q23,direct N1,198,D,D,207,am4N1,avian,sufficient,6796,6796,0,0,D,0.9985285462036492,0.9985285462036492,0.9985285462036492,0.017322105985178863,D:6786;E:1;G:1;N:8
+1G01,6Q23,direct N1,199,N,N,208,am4N1,avian,sufficient,6796,6796,0,0,N,0.9991171277221895,0.9991171277221895,0.9991171277221895,0.01104107839862324,D:2;N:6790;S:4
+1G01,6Q23,direct N1,220,N,N,232,am4N1,avian,sufficient,6796,6796,0,0,S,0.9789582107121836,0.014567392583872867,0.014567392583872867,0.17069023869734104,G:37;I:1;N:99;R:6;S:6653
+1G01,6Q23,direct N1,221,N,N,233,am4N1,avian,sufficient,6796,6796,0,0,N,0.9923484402589758,0.9923484402589758,0.9923484402589758,0.0682815667108997,D:47;N:6744;S:5
+1G01,6Q23,direct N1,222,I,I,234,am4N1,avian,sufficient,6796,6796,0,0,I,0.9973513831665686,0.9973513831665686,0.9973513831665686,0.029804771552746967,I:6778;M:3;T:3;V:12
+1G01,6Q23,direct N1,224,R,R,236,am4N1,avian,sufficient,6796,6796,0,0,R,1.0,1.0,1.0,-0.0,R:6796
+1G01,6Q23,direct N1,227,E,E,239,am4N1,avian,sufficient,6796,6796,0,0,E,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007642153412236921,D:3;E:6792;G:1
+1G01,6Q23,direct N1,245,P,P,257,am4N1,avian,sufficient,6796,6796,0,0,P,0.9983814008240142,0.9983814008240142,0.9983814008240142,0.01870763378812832,L:8;P:6785;S:3
+1G01,6Q23,direct N1,246,S,S,258,am4N1,avian,sufficient,6796,6796,0,0,S,0.9954384932313125,0.9954384932313125,0.9954384932313125,0.04726129512287633,G:12;N:18;R:1;S:6765
+1G01,6Q23,direct N1,247,N,N,259,am4N1,avian,sufficient,6796,6796,0,0,N,0.996174220129488,0.996174220129488,0.996174220129488,0.03802109333379686,D:24;I:1;K:1;N:6770
+1G01,6Q23,direct N1,276,E,E,288,am4N1,avian,sufficient,6796,6796,0,0,E,1.0,1.0,1.0,-0.0,E:6796
+1G01,6Q23,direct N1,277,E,E,289,am4N1,avian,sufficient,6796,6796,0,0,E,1.0,1.0,1.0,-0.0,E:6796
+1G01,6Q23,direct N1,347,N,N,361,am4N1,avian,sufficient,6796,6796,0,0,Y,0.9970570924072985,0.0,0.0,0.03446167211890978,C:8;D:5;H:5;S:2;Y:6776
+1G01,6Q23,direct N1,371,R,R,385,am4N1,avian,sufficient,6796,6796,0,0,R,0.9988228369629194,0.9988228369629194,0.9988228369629194,0.013791501052672189,K:7;M:1;R:6788
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,avian,sufficient,6796,6796,0,0,Y,1.0,1.0,1.0,-0.0,Y:6796
+1G01,6Q23,direct N1,431,P,P,448,am4N1,avian,sufficient,6796,6795,1,0,P,0.9966151582045621,0.9966151582045621,0.9966151582045621,0.039264500268727257,H:5;L:4;P:6772;S:6;T:8
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,avian,sufficient,6796,6796,0,0,R,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007164650101784223,R:6792;S:4
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,avian,sufficient,6796,6796,0,0,V,0.9966156562683932,0.0027957622130665096,0.9966156562683932,0.0354938144889024,A:2;G:2;I:19;V:6773
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,avian,sufficient,6796,6796,0,0,K,0.9920541494997057,0.9920541494997057,0.9920541494997057,0.07619848450334661,E:12;K:6742;N:38;R:3;T:1
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,avian,sufficient,6796,6796,0,0,D,1.0,1.0,1.0,-0.0,D:6796
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,avian,sufficient,6796,6796,0,0,R,0.9989699823425544,0.9989699823425544,0.9989699823425544,0.012721022064881921,G:4;I:3;R:6789
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,avian,sufficient,6796,6796,0,0,W,0.9997057092407299,0.9997057092407299,0.9997057092407299,0.0038766783023354476,L:2;W:6794
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,avian,sufficient,6796,6796,0,0,S,1.0,1.0,1.0,-0.0,S:6796
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,avian,sufficient,6796,6796,0,0,D,0.9985285462036492,0.9985285462036492,0.9985285462036492,0.017322105985178863,D:6786;E:1;G:1;N:8
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,avian,sufficient,6796,6796,0,0,N,0.9991171277221895,0.9991171277221895,0.9991171277221895,0.01104107839862324,D:2;N:6790;S:4
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,avian,sufficient,6796,6796,0,0,N,0.9923484402589758,0.9923484402589758,0.9923484402589758,0.0682815667108997,D:47;N:6744;S:5
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,avian,sufficient,6796,6796,0,0,I,0.9973513831665686,0.9973513831665686,0.9973513831665686,0.029804771552746967,I:6778;M:3;T:3;V:12
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,avian,sufficient,6796,6796,0,0,E,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007642153412236921,D:3;E:6792;G:1
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,avian,sufficient,6796,6796,0,0,S,0.9954384932313125,0.9954384932313125,0.9954384932313125,0.04726129512287633,G:12;N:18;R:1;S:6765
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,avian,sufficient,6796,6796,0,0,N,0.996174220129488,0.996174220129488,0.996174220129488,0.03802109333379686,D:24;I:1;K:1;N:6770
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,avian,sufficient,6796,6796,0,0,G,0.9977928193054738,0.9977928193054738,0.9977928193054738,0.02549596954198147,A:1;D:7;G:6781;S:7
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,avian,sufficient,6796,6796,0,0,R,1.0,1.0,1.0,-0.0,R:6796
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,avian,sufficient,6796,6796,0,0,N,0.9985285462036492,0.9985285462036492,0.9985285462036492,0.015965531389994403,D:10;N:6786
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,avian,sufficient,6796,6796,0,0,W,1.0,1.0,1.0,-0.0,W:6796
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,avian,sufficient,6796,6796,0,0,A,0.996174220129488,0.996174220129488,0.996174220129488,0.04331832700065971,A:6770;E:6;G:1;S:12;T:6;V:1
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,avian,sufficient,6796,6796,0,0,Y,0.9970570924072985,0.0,0.9970570924072985,0.03446167211890978,C:8;D:5;H:5;S:2;Y:6776
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,avian,sufficient,6796,6796,0,0,R,0.9988228369629194,0.9988228369629194,0.9988228369629194,0.013791501052672189,K:7;M:1;R:6788
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,avian,sufficient,6796,6796,0,0,Y,1.0,1.0,1.0,-0.0,Y:6796
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,avian,sufficient,6796,6796,0,0,R,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007164650101784223,R:6792;S:4
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,avian,sufficient,6796,6796,0,0,V,0.9966156562683932,0.0027957622130665096,0.0027957622130665096,0.0354938144889024,A:2;G:2;I:19;V:6773
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,avian,sufficient,6796,6796,0,0,K,0.9920541494997057,0.9920541494997057,0.0,0.07619848450334661,E:12;K:6742;N:38;R:3;T:1
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,avian,sufficient,6796,6796,0,0,D,1.0,1.0,1.0,-0.0,D:6796
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,avian,sufficient,6796,6796,0,0,R,0.9989699823425544,0.9989699823425544,0.9989699823425544,0.012721022064881921,G:4;I:3;R:6789
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,avian,sufficient,6796,6796,0,0,W,0.9997057092407299,0.9997057092407299,0.9997057092407299,0.0038766783023354476,L:2;W:6794
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,avian,sufficient,6796,6796,0,0,S,1.0,1.0,1.0,-0.0,S:6796
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,avian,sufficient,6796,6796,0,0,I,0.9973513831665686,0.9973513831665686,0.9973513831665686,0.029804771552746967,I:6778;M:3;T:3;V:12
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,avian,sufficient,6796,6796,0,0,E,0.9994114184814596,0.9994114184814596,0.9994114184814596,0.007642153412236921,D:3;E:6792;G:1
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,avian,sufficient,6796,6796,0,0,R,1.0,1.0,1.0,-0.0,R:6796
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,avian,sufficient,6796,6796,0,0,R,0.9988228369629194,0.9988228369629194,0.9988228369629194,0.013791501052672189,K:7;M:1;R:6788
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,avian,sufficient,6796,6796,0,0,Y,1.0,1.0,1.0,-0.0,Y:6796
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,avian,sufficient,6796,6796,0,0,I,0.9977928193054738,0.9977928193054738,0.9977928193054738,0.026381601736457955,F:1;I:6781;N:1;S:1;T:9;V:3
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,avian,sufficient,6796,6796,0,0,R,0.9949970570924073,0.9949970570924073,0.9949970570924073,0.05278315458392481,G:11;I:6;K:17;R:6762
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,avian,sufficient,6796,6795,1,0,P,0.9966151582045621,0.9966151582045621,0.9966151582045621,0.039264500268727257,H:5;L:4;P:6772;S:6;T:8
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,avian,sufficient,6796,6796,0,0,K,0.9549735138316657,0.9549735138316657,0.9549735138316657,0.31273761225478863,E:4;K:6490;Q:123;R:179
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,avian,sufficient,6796,6796,0,0,N,0.9932313125367863,0.9932313125367863,0.002354326074161271,0.06667665588785314,D:16;G:1;K:1;N:6750;S:28
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,avian,sufficient,6796,6796,0,0,I,0.9948499117127723,0.9948499117127723,0.0,0.05247447772708368,I:6761;S:1;T:15;V:19
+1G01,6Q23,direct N1,118,R,R,125,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+1G01,6Q23,direct N1,119,E,E,126,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+1G01,6Q23,direct N1,150,K,K,158,am4N1,bovine,sufficient,63,63,0,0,K,1.0,1.0,1.0,-0.0,K:63
+1G01,6Q23,direct N1,151,D,D,159,am4N1,bovine,sufficient,63,63,0,0,D,1.0,1.0,1.0,-0.0,D:63
+1G01,6Q23,direct N1,152,R,R,160,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+1G01,6Q23,direct N1,156,R,R,164,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+1G01,6Q23,direct N1,178,W,W,187,am4N1,bovine,sufficient,63,63,0,0,W,1.0,1.0,1.0,-0.0,W:63
+1G01,6Q23,direct N1,179,S,S,188,am4N1,bovine,sufficient,63,63,0,0,S,1.0,1.0,1.0,-0.0,S:63
+1G01,6Q23,direct N1,197,P,P,206,am4N1,bovine,sufficient,63,63,0,0,P,1.0,1.0,1.0,-0.0,P:63
+1G01,6Q23,direct N1,198,D,D,207,am4N1,bovine,sufficient,63,63,0,0,D,1.0,1.0,1.0,-0.0,D:63
+1G01,6Q23,direct N1,199,N,N,208,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+1G01,6Q23,direct N1,220,N,N,232,am4N1,bovine,sufficient,63,63,0,0,S,1.0,0.0,0.0,-0.0,S:63
+1G01,6Q23,direct N1,221,N,N,233,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+1G01,6Q23,direct N1,222,I,I,234,am4N1,bovine,sufficient,63,63,0,0,I,1.0,1.0,1.0,-0.0,I:63
+1G01,6Q23,direct N1,224,R,R,236,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+1G01,6Q23,direct N1,227,E,E,239,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+1G01,6Q23,direct N1,245,P,P,257,am4N1,bovine,sufficient,63,63,0,0,P,1.0,1.0,1.0,-0.0,P:63
+1G01,6Q23,direct N1,246,S,S,258,am4N1,bovine,sufficient,63,63,0,0,S,1.0,1.0,1.0,-0.0,S:63
+1G01,6Q23,direct N1,247,N,N,259,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+1G01,6Q23,direct N1,276,E,E,288,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+1G01,6Q23,direct N1,277,E,E,289,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+1G01,6Q23,direct N1,347,N,N,361,am4N1,bovine,sufficient,63,63,0,0,Y,0.9841269841269841,0.0,0.0,0.11759466565886476,S:1;Y:62
+1G01,6Q23,direct N1,371,R,R,385,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,bovine,sufficient,63,63,0,0,Y,1.0,1.0,1.0,-0.0,Y:63
+1G01,6Q23,direct N1,431,P,P,448,am4N1,bovine,sufficient,63,63,0,0,P,1.0,1.0,1.0,-0.0,P:63
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,bovine,sufficient,63,63,0,0,V,1.0,0.0,1.0,-0.0,V:63
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,bovine,sufficient,63,63,0,0,K,1.0,1.0,1.0,-0.0,K:63
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,bovine,sufficient,63,63,0,0,D,1.0,1.0,1.0,-0.0,D:63
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,bovine,sufficient,63,63,0,0,W,1.0,1.0,1.0,-0.0,W:63
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,bovine,sufficient,63,63,0,0,S,1.0,1.0,1.0,-0.0,S:63
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,bovine,sufficient,63,63,0,0,D,1.0,1.0,1.0,-0.0,D:63
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,bovine,sufficient,63,63,0,0,I,1.0,1.0,1.0,-0.0,I:63
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,bovine,sufficient,63,63,0,0,S,1.0,1.0,1.0,-0.0,S:63
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,bovine,sufficient,63,63,0,0,G,1.0,1.0,1.0,-0.0,G:63
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,1.0,-0.0,N:63
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,bovine,sufficient,63,63,0,0,W,1.0,1.0,1.0,-0.0,W:63
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,bovine,sufficient,63,63,0,0,A,1.0,1.0,1.0,-0.0,A:63
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,bovine,sufficient,63,63,0,0,Y,0.9841269841269841,0.0,0.9841269841269841,0.11759466565886476,S:1;Y:62
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,bovine,sufficient,63,63,0,0,Y,1.0,1.0,1.0,-0.0,Y:63
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,bovine,sufficient,63,63,0,0,V,1.0,0.0,0.0,-0.0,V:63
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,bovine,sufficient,63,63,0,0,K,1.0,1.0,0.0,-0.0,K:63
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,bovine,sufficient,63,63,0,0,D,1.0,1.0,1.0,-0.0,D:63
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,bovine,sufficient,63,63,0,0,W,1.0,1.0,1.0,-0.0,W:63
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,bovine,sufficient,63,63,0,0,S,1.0,1.0,1.0,-0.0,S:63
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,bovine,sufficient,63,63,0,0,I,1.0,1.0,1.0,-0.0,I:63
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,bovine,sufficient,63,63,0,0,E,1.0,1.0,1.0,-0.0,E:63
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,bovine,sufficient,63,63,0,0,Y,1.0,1.0,1.0,-0.0,Y:63
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,bovine,sufficient,63,63,0,0,I,1.0,1.0,1.0,-0.0,I:63
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,bovine,sufficient,63,63,0,0,R,1.0,1.0,1.0,-0.0,R:63
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,bovine,sufficient,63,63,0,0,P,1.0,1.0,1.0,-0.0,P:63
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,bovine,sufficient,63,63,0,0,K,1.0,1.0,1.0,-0.0,K:63
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,bovine,sufficient,63,63,0,0,N,1.0,1.0,0.0,-0.0,N:63
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,bovine,sufficient,63,63,0,0,I,1.0,1.0,0.0,-0.0,I:63
+1G01,6Q23,direct N1,118,R,R,125,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+1G01,6Q23,direct N1,119,E,E,126,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+1G01,6Q23,direct N1,150,K,K,158,am4N1,feline,sufficient,78,78,0,0,K,1.0,1.0,1.0,-0.0,K:78
+1G01,6Q23,direct N1,151,D,D,159,am4N1,feline,sufficient,78,78,0,0,D,1.0,1.0,1.0,-0.0,D:78
+1G01,6Q23,direct N1,152,R,R,160,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+1G01,6Q23,direct N1,156,R,R,164,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+1G01,6Q23,direct N1,178,W,W,187,am4N1,feline,sufficient,78,78,0,0,W,1.0,1.0,1.0,-0.0,W:78
+1G01,6Q23,direct N1,179,S,S,188,am4N1,feline,sufficient,78,78,0,0,S,1.0,1.0,1.0,-0.0,S:78
+1G01,6Q23,direct N1,197,P,P,206,am4N1,feline,sufficient,78,78,0,0,P,1.0,1.0,1.0,-0.0,P:78
+1G01,6Q23,direct N1,198,D,D,207,am4N1,feline,sufficient,78,78,0,0,D,1.0,1.0,1.0,-0.0,D:78
+1G01,6Q23,direct N1,199,N,N,208,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+1G01,6Q23,direct N1,220,N,N,232,am4N1,feline,sufficient,78,78,0,0,S,1.0,0.0,0.0,-0.0,S:78
+1G01,6Q23,direct N1,221,N,N,233,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+1G01,6Q23,direct N1,222,I,I,234,am4N1,feline,sufficient,78,78,0,0,I,1.0,1.0,1.0,-0.0,I:78
+1G01,6Q23,direct N1,224,R,R,236,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+1G01,6Q23,direct N1,227,E,E,239,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+1G01,6Q23,direct N1,245,P,P,257,am4N1,feline,sufficient,78,78,0,0,P,1.0,1.0,1.0,-0.0,P:78
+1G01,6Q23,direct N1,246,S,S,258,am4N1,feline,sufficient,78,78,0,0,S,1.0,1.0,1.0,-0.0,S:78
+1G01,6Q23,direct N1,247,N,N,259,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+1G01,6Q23,direct N1,276,E,E,288,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+1G01,6Q23,direct N1,277,E,E,289,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+1G01,6Q23,direct N1,347,N,N,361,am4N1,feline,sufficient,78,78,0,0,Y,1.0,0.0,0.0,-0.0,Y:78
+1G01,6Q23,direct N1,371,R,R,385,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,feline,sufficient,78,78,0,0,Y,1.0,1.0,1.0,-0.0,Y:78
+1G01,6Q23,direct N1,431,P,P,448,am4N1,feline,sufficient,78,78,0,0,P,1.0,1.0,1.0,-0.0,P:78
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,feline,sufficient,78,78,0,0,V,0.9871794871794872,0.01282051282051282,0.9871794871794872,0.0989590953557431,I:1;V:77
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,feline,sufficient,78,78,0,0,K,1.0,1.0,1.0,-0.0,K:78
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,feline,sufficient,78,78,0,0,D,1.0,1.0,1.0,-0.0,D:78
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,feline,sufficient,78,78,0,0,W,1.0,1.0,1.0,-0.0,W:78
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,feline,sufficient,78,78,0,0,S,1.0,1.0,1.0,-0.0,S:78
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,feline,sufficient,78,78,0,0,D,1.0,1.0,1.0,-0.0,D:78
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,feline,sufficient,78,78,0,0,I,1.0,1.0,1.0,-0.0,I:78
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,feline,sufficient,78,78,0,0,S,1.0,1.0,1.0,-0.0,S:78
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,feline,sufficient,78,78,0,0,G,1.0,1.0,1.0,-0.0,G:78
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,1.0,-0.0,N:78
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,feline,sufficient,78,78,0,0,W,1.0,1.0,1.0,-0.0,W:78
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,feline,sufficient,78,78,0,0,A,1.0,1.0,1.0,-0.0,A:78
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,feline,sufficient,78,78,0,0,Y,1.0,0.0,1.0,-0.0,Y:78
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,feline,sufficient,78,78,0,0,Y,1.0,1.0,1.0,-0.0,Y:78
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,feline,sufficient,78,78,0,0,V,0.9871794871794872,0.01282051282051282,0.01282051282051282,0.0989590953557431,I:1;V:77
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,feline,sufficient,78,78,0,0,K,1.0,1.0,0.0,-0.0,K:78
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,feline,sufficient,78,78,0,0,D,1.0,1.0,1.0,-0.0,D:78
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,feline,sufficient,78,78,0,0,W,1.0,1.0,1.0,-0.0,W:78
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,feline,sufficient,78,78,0,0,S,1.0,1.0,1.0,-0.0,S:78
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,feline,sufficient,78,78,0,0,I,1.0,1.0,1.0,-0.0,I:78
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,feline,sufficient,78,78,0,0,E,1.0,1.0,1.0,-0.0,E:78
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,feline,sufficient,78,78,0,0,Y,1.0,1.0,1.0,-0.0,Y:78
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,feline,sufficient,78,78,0,0,I,1.0,1.0,1.0,-0.0,I:78
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,feline,sufficient,78,78,0,0,R,1.0,1.0,1.0,-0.0,R:78
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,feline,sufficient,78,78,0,0,P,1.0,1.0,1.0,-0.0,P:78
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,feline,sufficient,78,78,0,0,K,0.9743589743589743,0.9743589743589743,0.9743589743589743,0.17203694935311378,K:76;R:2
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,feline,sufficient,78,78,0,0,N,1.0,1.0,0.0,-0.0,N:78
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,feline,sufficient,78,78,0,0,I,1.0,1.0,0.0,-0.0,I:78
+1G01,6Q23,direct N1,118,R,R,125,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+1G01,6Q23,direct N1,119,E,E,126,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+1G01,6Q23,direct N1,150,K,K,158,am4N1,human,exploratory_small_n,19,19,0,0,K,1.0,1.0,1.0,-0.0,K:19
+1G01,6Q23,direct N1,151,D,D,159,am4N1,human,exploratory_small_n,19,19,0,0,D,1.0,1.0,1.0,-0.0,D:19
+1G01,6Q23,direct N1,152,R,R,160,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+1G01,6Q23,direct N1,156,R,R,164,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+1G01,6Q23,direct N1,178,W,W,187,am4N1,human,exploratory_small_n,19,19,0,0,W,1.0,1.0,1.0,-0.0,W:19
+1G01,6Q23,direct N1,179,S,S,188,am4N1,human,exploratory_small_n,19,19,0,0,S,1.0,1.0,1.0,-0.0,S:19
+1G01,6Q23,direct N1,197,P,P,206,am4N1,human,exploratory_small_n,19,19,0,0,P,1.0,1.0,1.0,-0.0,P:19
+1G01,6Q23,direct N1,198,D,D,207,am4N1,human,exploratory_small_n,19,19,0,0,D,1.0,1.0,1.0,-0.0,D:19
+1G01,6Q23,direct N1,199,N,N,208,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+1G01,6Q23,direct N1,220,N,N,232,am4N1,human,exploratory_small_n,19,19,0,0,S,0.8421052631578947,0.10526315789473684,0.10526315789473684,0.7742433029172697,G:1;N:2;S:16
+1G01,6Q23,direct N1,221,N,N,233,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+1G01,6Q23,direct N1,222,I,I,234,am4N1,human,exploratory_small_n,19,19,0,0,I,1.0,1.0,1.0,-0.0,I:19
+1G01,6Q23,direct N1,224,R,R,236,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+1G01,6Q23,direct N1,227,E,E,239,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+1G01,6Q23,direct N1,245,P,P,257,am4N1,human,exploratory_small_n,19,19,0,0,P,1.0,1.0,1.0,-0.0,P:19
+1G01,6Q23,direct N1,246,S,S,258,am4N1,human,exploratory_small_n,19,19,0,0,S,0.8421052631578947,0.8421052631578947,0.8421052631578947,0.6292492238560345,N:3;S:16
+1G01,6Q23,direct N1,247,N,N,259,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+1G01,6Q23,direct N1,276,E,E,288,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+1G01,6Q23,direct N1,277,E,E,289,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+1G01,6Q23,direct N1,347,N,N,361,am4N1,human,exploratory_small_n,19,19,0,0,Y,1.0,0.0,0.0,-0.0,Y:19
+1G01,6Q23,direct N1,371,R,R,385,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,human,exploratory_small_n,19,19,0,0,Y,1.0,1.0,1.0,-0.0,Y:19
+1G01,6Q23,direct N1,431,P,P,448,am4N1,human,exploratory_small_n,19,19,0,0,P,1.0,1.0,1.0,-0.0,P:19
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,human,exploratory_small_n,19,19,0,0,V,1.0,0.0,1.0,-0.0,V:19
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,human,exploratory_small_n,19,19,0,0,K,1.0,1.0,1.0,-0.0,K:19
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,human,exploratory_small_n,19,19,0,0,D,1.0,1.0,1.0,-0.0,D:19
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,human,exploratory_small_n,19,19,0,0,W,1.0,1.0,1.0,-0.0,W:19
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,human,exploratory_small_n,19,19,0,0,S,1.0,1.0,1.0,-0.0,S:19
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,human,exploratory_small_n,19,19,0,0,D,1.0,1.0,1.0,-0.0,D:19
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,human,exploratory_small_n,19,19,0,0,I,1.0,1.0,1.0,-0.0,I:19
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,human,exploratory_small_n,19,19,0,0,S,0.8421052631578947,0.8421052631578947,0.8421052631578947,0.6292492238560345,N:3;S:16
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,human,exploratory_small_n,19,19,0,0,G,1.0,1.0,1.0,-0.0,G:19
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,1.0,-0.0,N:19
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,human,exploratory_small_n,19,19,0,0,W,1.0,1.0,1.0,-0.0,W:19
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,human,exploratory_small_n,19,19,0,0,A,1.0,1.0,1.0,-0.0,A:19
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,human,exploratory_small_n,19,19,0,0,Y,1.0,0.0,1.0,-0.0,Y:19
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,human,exploratory_small_n,19,19,0,0,Y,1.0,1.0,1.0,-0.0,Y:19
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,human,exploratory_small_n,19,19,0,0,V,1.0,0.0,0.0,-0.0,V:19
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,human,exploratory_small_n,19,19,0,0,K,1.0,1.0,0.0,-0.0,K:19
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,human,exploratory_small_n,19,19,0,0,D,1.0,1.0,1.0,-0.0,D:19
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,human,exploratory_small_n,19,19,0,0,W,1.0,1.0,1.0,-0.0,W:19
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,human,exploratory_small_n,19,19,0,0,S,1.0,1.0,1.0,-0.0,S:19
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,human,exploratory_small_n,19,19,0,0,I,1.0,1.0,1.0,-0.0,I:19
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,human,exploratory_small_n,19,19,0,0,E,1.0,1.0,1.0,-0.0,E:19
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,human,exploratory_small_n,19,19,0,0,Y,1.0,1.0,1.0,-0.0,Y:19
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,human,exploratory_small_n,19,19,0,0,I,1.0,1.0,1.0,-0.0,I:19
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,human,exploratory_small_n,19,19,0,0,R,1.0,1.0,1.0,-0.0,R:19
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,human,exploratory_small_n,19,19,0,0,P,1.0,1.0,1.0,-0.0,P:19
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,human,exploratory_small_n,19,19,0,0,K,0.5789473684210527,0.5789473684210527,0.5789473684210527,0.9819407868640977,K:11;R:8
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,human,exploratory_small_n,19,19,0,0,N,1.0,1.0,0.0,-0.0,N:19
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,human,exploratory_small_n,19,19,0,0,I,1.0,1.0,0.0,-0.0,I:19
+1G01,6Q23,direct N1,118,R,R,125,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+1G01,6Q23,direct N1,119,E,E,126,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+1G01,6Q23,direct N1,150,K,K,158,am4N1,other_mammal,sufficient,77,77,0,0,K,1.0,1.0,1.0,-0.0,K:77
+1G01,6Q23,direct N1,151,D,D,159,am4N1,other_mammal,sufficient,77,77,0,0,D,1.0,1.0,1.0,-0.0,D:77
+1G01,6Q23,direct N1,152,R,R,160,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+1G01,6Q23,direct N1,156,R,R,164,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+1G01,6Q23,direct N1,178,W,W,187,am4N1,other_mammal,sufficient,77,77,0,0,W,1.0,1.0,1.0,-0.0,W:77
+1G01,6Q23,direct N1,179,S,S,188,am4N1,other_mammal,sufficient,77,77,0,0,S,1.0,1.0,1.0,-0.0,S:77
+1G01,6Q23,direct N1,197,P,P,206,am4N1,other_mammal,sufficient,77,77,0,0,P,1.0,1.0,1.0,-0.0,P:77
+1G01,6Q23,direct N1,198,D,D,207,am4N1,other_mammal,sufficient,77,77,0,0,D,1.0,1.0,1.0,-0.0,D:77
+1G01,6Q23,direct N1,199,N,N,208,am4N1,other_mammal,sufficient,77,77,0,0,N,1.0,1.0,1.0,-0.0,N:77
+1G01,6Q23,direct N1,220,N,N,232,am4N1,other_mammal,sufficient,77,77,0,0,S,1.0,0.0,0.0,-0.0,S:77
+1G01,6Q23,direct N1,221,N,N,233,am4N1,other_mammal,sufficient,77,77,0,0,N,1.0,1.0,1.0,-0.0,N:77
+1G01,6Q23,direct N1,222,I,I,234,am4N1,other_mammal,sufficient,77,77,0,0,I,1.0,1.0,1.0,-0.0,I:77
+1G01,6Q23,direct N1,224,R,R,236,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+1G01,6Q23,direct N1,227,E,E,239,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+1G01,6Q23,direct N1,245,P,P,257,am4N1,other_mammal,sufficient,77,77,0,0,P,1.0,1.0,1.0,-0.0,P:77
+1G01,6Q23,direct N1,246,S,S,258,am4N1,other_mammal,sufficient,77,77,0,0,S,0.974025974025974,0.974025974025974,0.974025974025974,0.19975534865345895,G:1;N:1;S:75
+1G01,6Q23,direct N1,247,N,N,259,am4N1,other_mammal,sufficient,77,77,0,0,N,0.961038961038961,0.961038961038961,0.961038961038961,0.23750814382859292,D:3;N:74
+1G01,6Q23,direct N1,276,E,E,288,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+1G01,6Q23,direct N1,277,E,E,289,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+1G01,6Q23,direct N1,347,N,N,361,am4N1,other_mammal,sufficient,77,77,0,0,Y,0.987012987012987,0.0,0.0,0.10000094301032347,H:1;Y:76
+1G01,6Q23,direct N1,371,R,R,385,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,other_mammal,sufficient,77,77,0,0,Y,1.0,1.0,1.0,-0.0,Y:77
+1G01,6Q23,direct N1,431,P,P,448,am4N1,other_mammal,sufficient,77,77,0,0,P,1.0,1.0,1.0,-0.0,P:77
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,other_mammal,sufficient,77,77,0,0,V,1.0,0.0,1.0,-0.0,V:77
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,other_mammal,sufficient,77,77,0,0,K,1.0,1.0,1.0,-0.0,K:77
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,other_mammal,sufficient,77,77,0,0,D,1.0,1.0,1.0,-0.0,D:77
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,other_mammal,sufficient,77,77,0,0,W,1.0,1.0,1.0,-0.0,W:77
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,other_mammal,sufficient,77,77,0,0,S,1.0,1.0,1.0,-0.0,S:77
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,other_mammal,sufficient,77,77,0,0,D,1.0,1.0,1.0,-0.0,D:77
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,other_mammal,sufficient,77,77,0,0,N,1.0,1.0,1.0,-0.0,N:77
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,other_mammal,sufficient,77,77,0,0,N,1.0,1.0,1.0,-0.0,N:77
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,other_mammal,sufficient,77,77,0,0,I,1.0,1.0,1.0,-0.0,I:77
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,other_mammal,sufficient,77,77,0,0,S,0.974025974025974,0.974025974025974,0.974025974025974,0.19975534865345895,G:1;N:1;S:75
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,other_mammal,sufficient,77,77,0,0,N,0.961038961038961,0.961038961038961,0.961038961038961,0.23750814382859292,D:3;N:74
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,other_mammal,sufficient,77,77,0,0,G,1.0,1.0,1.0,-0.0,G:77
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,other_mammal,sufficient,77,77,0,0,N,1.0,1.0,1.0,-0.0,N:77
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,other_mammal,sufficient,77,77,0,0,W,1.0,1.0,1.0,-0.0,W:77
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,other_mammal,sufficient,77,77,0,0,A,1.0,1.0,1.0,-0.0,A:77
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,other_mammal,sufficient,77,77,0,0,Y,0.987012987012987,0.0,0.987012987012987,0.10000094301032347,H:1;Y:76
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,other_mammal,sufficient,77,77,0,0,Y,1.0,1.0,1.0,-0.0,Y:77
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,other_mammal,sufficient,77,77,0,0,V,1.0,0.0,0.0,-0.0,V:77
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,other_mammal,sufficient,77,77,0,0,K,1.0,1.0,0.0,-0.0,K:77
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,other_mammal,sufficient,77,77,0,0,D,1.0,1.0,1.0,-0.0,D:77
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,other_mammal,sufficient,77,77,0,0,W,1.0,1.0,1.0,-0.0,W:77
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,other_mammal,sufficient,77,77,0,0,S,1.0,1.0,1.0,-0.0,S:77
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,other_mammal,sufficient,77,77,0,0,I,1.0,1.0,1.0,-0.0,I:77
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,other_mammal,sufficient,77,77,0,0,E,1.0,1.0,1.0,-0.0,E:77
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,other_mammal,sufficient,77,77,0,0,R,1.0,1.0,1.0,-0.0,R:77
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,other_mammal,sufficient,77,77,0,0,Y,1.0,1.0,1.0,-0.0,Y:77
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,other_mammal,sufficient,77,77,0,0,I,1.0,1.0,1.0,-0.0,I:77
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,other_mammal,sufficient,77,77,0,0,R,0.974025974025974,0.974025974025974,0.974025974025974,0.19975534865345895,G:1;K:1;R:75
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,other_mammal,sufficient,77,77,0,0,P,1.0,1.0,1.0,-0.0,P:77
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,other_mammal,sufficient,77,77,0,0,K,0.948051948051948,0.948051948051948,0.948051948051948,0.3465632576008591,K:73;Q:2;R:2
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,other_mammal,sufficient,77,77,0,0,N,0.987012987012987,0.987012987012987,0.0,0.10000094301032347,N:76;S:1
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,other_mammal,sufficient,77,77,0,0,I,1.0,1.0,0.0,-0.0,I:77
+1G01,6Q23,direct N1,118,R,R,125,am4N1,unknown,sufficient,471,471,0,0,R,0.9490445859872612,0.9490445859872612,0.9490445859872612,0.2904417071791297,R:447;S:24
+1G01,6Q23,direct N1,119,E,E,126,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+1G01,6Q23,direct N1,150,K,K,158,am4N1,unknown,sufficient,471,471,0,0,K,0.9830148619957537,0.9830148619957537,0.9830148619957537,0.12416061383892024,K:463;N:8
+1G01,6Q23,direct N1,151,D,D,159,am4N1,unknown,sufficient,471,471,0,0,D,1.0,1.0,1.0,-0.0,D:471
+1G01,6Q23,direct N1,152,R,R,160,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+1G01,6Q23,direct N1,156,R,R,164,am4N1,unknown,sufficient,471,471,0,0,R,0.9978768577494692,0.9978768577494692,0.9978768577494692,0.02191241121458814,K:1;R:470
+1G01,6Q23,direct N1,178,W,W,187,am4N1,unknown,sufficient,471,471,0,0,W,1.0,1.0,1.0,-0.0,W:471
+1G01,6Q23,direct N1,179,S,S,188,am4N1,unknown,sufficient,471,471,0,0,S,1.0,1.0,1.0,-0.0,S:471
+1G01,6Q23,direct N1,197,P,P,206,am4N1,unknown,sufficient,471,471,0,0,P,1.0,1.0,1.0,-0.0,P:471
+1G01,6Q23,direct N1,198,D,D,207,am4N1,unknown,sufficient,471,471,0,0,D,0.9915074309978769,0.9915074309978769,0.9915074309978769,0.07062534845691883,D:467;N:4
+1G01,6Q23,direct N1,199,N,N,208,am4N1,unknown,sufficient,471,471,0,0,N,1.0,1.0,1.0,-0.0,N:471
+1G01,6Q23,direct N1,220,N,N,232,am4N1,unknown,sufficient,471,471,0,0,S,0.9830148619957537,0.016985138004246284,0.016985138004246284,0.12416061383892024,N:8;S:463
+1G01,6Q23,direct N1,221,N,N,233,am4N1,unknown,sufficient,471,471,0,0,N,0.9469214437367304,0.9469214437367304,0.9469214437367304,0.3249266034264409,D:23;G:1;N:446;S:1
+1G01,6Q23,direct N1,222,I,I,234,am4N1,unknown,sufficient,471,471,0,0,I,1.0,1.0,1.0,-0.0,I:471
+1G01,6Q23,direct N1,224,R,R,236,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+1G01,6Q23,direct N1,227,E,E,239,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+1G01,6Q23,direct N1,245,P,P,257,am4N1,unknown,sufficient,471,471,0,0,P,1.0,1.0,1.0,-0.0,P:471
+1G01,6Q23,direct N1,246,S,S,258,am4N1,unknown,sufficient,471,471,0,0,S,1.0,1.0,1.0,-0.0,S:471
+1G01,6Q23,direct N1,247,N,N,259,am4N1,unknown,sufficient,471,471,0,0,N,0.9957537154989384,0.9957537154989384,0.9957537154989384,0.03957202080235517,D:2;N:469
+1G01,6Q23,direct N1,276,E,E,288,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+1G01,6Q23,direct N1,277,E,E,289,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+1G01,6Q23,direct N1,347,N,N,361,am4N1,unknown,sufficient,471,471,0,0,Y,0.9978768577494692,0.0,0.0,0.02191241121458814,D:1;Y:470
+1G01,6Q23,direct N1,371,R,R,385,am4N1,unknown,sufficient,471,471,0,0,R,0.9915074309978769,0.9915074309978769,0.9915074309978769,0.07062534845691883,K:4;R:467
+1G01,6Q23,direct N1,406,Y,Y,419,am4N1,unknown,sufficient,471,471,0,0,Y,1.0,1.0,1.0,-0.0,Y:471
+1G01,6Q23,direct N1,431,P,P,448,am4N1,unknown,sufficient,471,471,0,0,P,1.0,1.0,1.0,-0.0,P:471
+FNI9,9NJ2,direct N1,118,R,R,125,am4N1,unknown,sufficient,471,471,0,0,R,0.9490445859872612,0.9490445859872612,0.9490445859872612,0.2904417071791297,R:447;S:24
+FNI9,9NJ2,direct N1,149,I,V,157,am4N1,unknown,sufficient,471,471,0,0,V,0.9957537154989384,0.004246284501061571,0.9957537154989384,0.03957202080235517,I:2;V:469
+FNI9,9NJ2,direct N1,150,K,K,158,am4N1,unknown,sufficient,471,471,0,0,K,0.9830148619957537,0.9830148619957537,0.9830148619957537,0.12416061383892024,K:463;N:8
+FNI9,9NJ2,direct N1,151,D,D,159,am4N1,unknown,sufficient,471,471,0,0,D,1.0,1.0,1.0,-0.0,D:471
+FNI9,9NJ2,direct N1,152,R,R,160,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+FNI9,9NJ2,direct N1,178,W,W,187,am4N1,unknown,sufficient,471,471,0,0,W,1.0,1.0,1.0,-0.0,W:471
+FNI9,9NJ2,direct N1,179,S,S,188,am4N1,unknown,sufficient,471,471,0,0,S,1.0,1.0,1.0,-0.0,S:471
+FNI9,9NJ2,direct N1,198,D,D,207,am4N1,unknown,sufficient,471,471,0,0,D,0.9915074309978769,0.9915074309978769,0.9915074309978769,0.07062534845691883,D:467;N:4
+FNI9,9NJ2,direct N1,199,N,N,208,am4N1,unknown,sufficient,471,471,0,0,N,1.0,1.0,1.0,-0.0,N:471
+FNI9,9NJ2,direct N1,221,N,N,233,am4N1,unknown,sufficient,471,471,0,0,N,0.9469214437367304,0.9469214437367304,0.9469214437367304,0.3249266034264409,D:23;G:1;N:446;S:1
+FNI9,9NJ2,direct N1,222,I,I,234,am4N1,unknown,sufficient,471,471,0,0,I,1.0,1.0,1.0,-0.0,I:471
+FNI9,9NJ2,direct N1,227,E,E,239,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+FNI9,9NJ2,direct N1,246,S,S,258,am4N1,unknown,sufficient,471,471,0,0,S,1.0,1.0,1.0,-0.0,S:471
+FNI9,9NJ2,direct N1,247,N,N,259,am4N1,unknown,sufficient,471,471,0,0,N,0.9957537154989384,0.9957537154989384,0.9957537154989384,0.03957202080235517,D:2;N:469
+FNI9,9NJ2,direct N1,248,G,G,260,am4N1,unknown,sufficient,471,471,0,0,G,0.9893842887473461,0.9893842887473461,0.9893842887473461,0.09251160755568213,A:1;G:466;S:4
+FNI9,9NJ2,direct N1,292,R,R,304,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+FNI9,9NJ2,direct N1,294,N,N,306,am4N1,unknown,sufficient,471,471,0,0,N,0.9957537154989384,0.9957537154989384,0.9957537154989384,0.03957202080235517,D:2;N:469
+FNI9,9NJ2,direct N1,295,W,W,308,am4N1,unknown,sufficient,471,471,0,0,W,1.0,1.0,1.0,-0.0,W:471
+FNI9,9NJ2,direct N1,346,A,A,360,am4N1,unknown,sufficient,471,471,0,0,A,0.9766454352441614,0.9766454352441614,0.9766454352441614,0.1796250522952119,A:460;E:3;S:8
+FNI9,9NJ2,direct N1,347,N,Y,361,am4N1,unknown,sufficient,471,471,0,0,Y,0.9978768577494692,0.0,0.9978768577494692,0.02191241121458814,D:1;Y:470
+FNI9,9NJ2,direct N1,371,R,R,385,am4N1,unknown,sufficient,471,471,0,0,R,0.9915074309978769,0.9915074309978769,0.9915074309978769,0.07062534845691883,K:4;R:467
+FNI9,9NJ2,direct N1,406,Y,Y,419,am4N1,unknown,sufficient,471,471,0,0,Y,1.0,1.0,1.0,-0.0,Y:471
+Z2B3,6LXJ,transferred from N9,118,R,R,125,am4N1,unknown,sufficient,471,471,0,0,R,0.9490445859872612,0.9490445859872612,0.9490445859872612,0.2904417071791297,R:447;S:24
+Z2B3,6LXJ,transferred from N9,149,I,I,157,am4N1,unknown,sufficient,471,471,0,0,V,0.9957537154989384,0.004246284501061571,0.004246284501061571,0.03957202080235517,I:2;V:469
+Z2B3,6LXJ,transferred from N9,150,K,H,158,am4N1,unknown,sufficient,471,471,0,0,K,0.9830148619957537,0.9830148619957537,0.0,0.12416061383892024,K:463;N:8
+Z2B3,6LXJ,transferred from N9,151,D,D,159,am4N1,unknown,sufficient,471,471,0,0,D,1.0,1.0,1.0,-0.0,D:471
+Z2B3,6LXJ,transferred from N9,152,R,R,160,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+Z2B3,6LXJ,transferred from N9,178,W,W,187,am4N1,unknown,sufficient,471,471,0,0,W,1.0,1.0,1.0,-0.0,W:471
+Z2B3,6LXJ,transferred from N9,179,S,S,188,am4N1,unknown,sufficient,471,471,0,0,S,1.0,1.0,1.0,-0.0,S:471
+Z2B3,6LXJ,transferred from N9,222,I,I,234,am4N1,unknown,sufficient,471,471,0,0,I,1.0,1.0,1.0,-0.0,I:471
+Z2B3,6LXJ,transferred from N9,227,E,E,239,am4N1,unknown,sufficient,471,471,0,0,E,1.0,1.0,1.0,-0.0,E:471
+Z2B3,6LXJ,transferred from N9,292,R,R,304,am4N1,unknown,sufficient,471,471,0,0,R,1.0,1.0,1.0,-0.0,R:471
+Z2B3,6LXJ,transferred from N9,371,R,R,385,am4N1,unknown,sufficient,471,471,0,0,R,0.9915074309978769,0.9915074309978769,0.9915074309978769,0.07062534845691883,K:4;R:467
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,am4N1,unknown,sufficient,471,471,0,0,Y,1.0,1.0,1.0,-0.0,Y:471
+Z2B3,6LXJ,transferred from N9,427,I,I,444,am4N1,unknown,sufficient,471,471,0,0,I,0.9830148619957537,0.9830148619957537,0.9830148619957537,0.12416061383892024,I:463;T:8
+Z2B3,6LXJ,transferred from N9,430,R,R,447,am4N1,unknown,sufficient,471,471,0,0,R,0.9978768577494692,0.9978768577494692,0.9978768577494692,0.02191241121458814,G:1;R:470
+Z2B3,6LXJ,transferred from N9,431,P,P,448,am4N1,unknown,sufficient,471,471,0,0,P,1.0,1.0,1.0,-0.0,P:471
+Z2B3,6LXJ,transferred from N9,432,K,K,449,am4N1,unknown,sufficient,471,471,0,0,K,0.9426751592356688,0.9426751592356688,0.9426751592356688,0.3385704058679527,E:25;K:444;R:2
+Z2B3,6LXJ,transferred from N9,435,N,D,452,am4N1,unknown,sufficient,471,471,0,0,N,0.9978768577494692,0.9978768577494692,0.0021231422505307855,0.02191241121458814,D:1;N:470
+Z2B3,6LXJ,transferred from N9,437,I,W,454,am4N1,unknown,sufficient,471,471,0,0,I,0.9957537154989384,0.9957537154989384,0.0,0.03957202080235517,I:469;V:2
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,avian,sufficient,1773,1773,0,0,K,0.9971799210377891,0.9971799210377891,0.9971799210377891,0.027948977989220004,E:5;K:1768
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,avian,sufficient,1773,1773,0,0,D,1.0,1.0,1.0,-0.0,D:1773
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,avian,sufficient,1773,1773,0,0,W,1.0,1.0,1.0,-0.0,W:1773
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,avian,sufficient,1773,1773,0,0,S,1.0,1.0,1.0,-0.0,S:1773
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,avian,sufficient,1773,1773,0,0,P,1.0,1.0,1.0,-0.0,P:1773
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,avian,sufficient,1773,1773,0,0,D,1.0,1.0,1.0,-0.0,D:1773
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,avian,sufficient,1773,1773,0,0,N,1.0,1.0,1.0,-0.0,N:1773
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,avian,sufficient,1773,1773,0,0,N,1.0,1.0,1.0,-0.0,N:1773
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,avian,sufficient,1773,1773,0,0,N,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1772;S:1
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,avian,sufficient,1773,1773,0,0,I,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,I:1772;V:1
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,avian,sufficient,1773,1773,0,0,P,1.0,1.0,1.0,-0.0,P:1773
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,avian,sufficient,1773,1773,0,0,S,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1;S:1772
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,avian,sufficient,1773,1773,0,0,N,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1772;S:1
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,avian,sufficient,1773,1773,0,0,Y,0.9921037789058094,0.0005640157924421884,0.0005640157924421884,0.0750996642217627,C:1;H:11;N:1;S:1;Y:1759
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,avian,sufficient,1773,1773,0,0,R,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,G:1;R:1772
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,avian,sufficient,1773,1773,0,0,Y,1.0,1.0,1.0,-0.0,Y:1773
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,avian,sufficient,1773,1773,0,0,P,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,A:1;P:1772
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,avian,sufficient,1773,1773,0,0,V,1.0,0.0,1.0,-0.0,V:1773
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,avian,sufficient,1773,1773,0,0,K,0.9971799210377891,0.9971799210377891,0.9971799210377891,0.027948977989220004,E:5;K:1768
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,avian,sufficient,1773,1773,0,0,D,1.0,1.0,1.0,-0.0,D:1773
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,avian,sufficient,1773,1773,0,0,W,1.0,1.0,1.0,-0.0,W:1773
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,avian,sufficient,1773,1773,0,0,S,1.0,1.0,1.0,-0.0,S:1773
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,avian,sufficient,1773,1773,0,0,D,1.0,1.0,1.0,-0.0,D:1773
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,avian,sufficient,1773,1773,0,0,N,1.0,1.0,1.0,-0.0,N:1773
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,avian,sufficient,1773,1773,0,0,N,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1772;S:1
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,avian,sufficient,1773,1773,0,0,I,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,I:1772;V:1
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,avian,sufficient,1773,1773,0,0,S,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1;S:1772
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,avian,sufficient,1773,1773,0,0,N,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,N:1772;S:1
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,avian,sufficient,1773,1773,0,0,G,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,G:1772;W:1
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,avian,sufficient,1773,1773,0,0,N,1.0,1.0,1.0,-0.0,N:1773
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,avian,sufficient,1773,1773,0,0,W,1.0,1.0,1.0,-0.0,W:1773
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,avian,sufficient,1773,1773,0,0,A,1.0,1.0,1.0,-0.0,A:1773
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,avian,sufficient,1773,1773,0,0,Y,0.9921037789058094,0.0005640157924421884,0.9921037789058094,0.0750996642217627,C:1;H:11;N:1;S:1;Y:1759
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,avian,sufficient,1773,1773,0,0,R,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,G:1;R:1772
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,avian,sufficient,1773,1773,0,0,Y,1.0,1.0,1.0,-0.0,Y:1773
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,avian,sufficient,1773,1773,0,0,V,1.0,0.0,0.0,-0.0,V:1773
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,avian,sufficient,1773,1773,0,0,K,0.9971799210377891,0.9971799210377891,0.0,0.027948977989220004,E:5;K:1768
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,avian,sufficient,1773,1773,0,0,D,1.0,1.0,1.0,-0.0,D:1773
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,avian,sufficient,1773,1773,0,0,W,1.0,1.0,1.0,-0.0,W:1773
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,avian,sufficient,1773,1773,0,0,S,1.0,1.0,1.0,-0.0,S:1773
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,avian,sufficient,1773,1773,0,0,I,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,I:1772;V:1
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,avian,sufficient,1773,1773,0,0,E,1.0,1.0,1.0,-0.0,E:1773
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,avian,sufficient,1773,1773,0,0,R,1.0,1.0,1.0,-0.0,R:1773
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,avian,sufficient,1773,1773,0,0,R,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,G:1;R:1772
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,avian,sufficient,1773,1773,0,0,Y,1.0,1.0,1.0,-0.0,Y:1773
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,avian,sufficient,1773,1773,0,0,I,0.9983079526226735,0.9983079526226735,0.9983079526226735,0.019571546449993253,I:1770;S:1;T:2
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,avian,sufficient,1773,1773,0,0,R,0.9988719684151156,0.9988719684151156,0.9988719684151156,0.013800178063020231,G:1;K:1;R:1771
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,avian,sufficient,1773,1773,0,0,P,0.9994359842075579,0.9994359842075579,0.9994359842075579,0.006900318631631348,A:1;P:1772
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,avian,sufficient,1773,1773,0,0,K,0.9921037789058094,0.9921037789058094,0.9921037789058094,0.06649886269677896,E:14;K:1759
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,avian,sufficient,1773,1773,0,0,N,0.9847715736040609,0.9847715736040609,0.0022560631697687537,0.12848243801354697,D:4;K:2;N:1746;S:21
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,avian,sufficient,1773,1772,0,1,I,0.7285553047404063,0.7285553047404063,0.0,0.8642024024667702,I:1291;S:3;T:1;V:477
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,bovine,sufficient,4588,4588,0,0,K,1.0,1.0,1.0,-0.0,K:4588
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,bovine,sufficient,4588,4588,0,0,D,1.0,1.0,1.0,-0.0,D:4588
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,bovine,sufficient,4588,4588,0,0,W,1.0,1.0,1.0,-0.0,W:4588
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,bovine,sufficient,4588,4588,0,0,S,1.0,1.0,1.0,-0.0,S:4588
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,bovine,sufficient,4588,4588,0,0,P,1.0,1.0,1.0,-0.0,P:4588
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,bovine,sufficient,4588,4588,0,0,D,1.0,1.0,1.0,-0.0,D:4588
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.999128160418483,0.999128160418483,0.999128160418483,0.010118322262195598,D:4;N:4584
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.9997820401046208,0.9997820401046208,0.9997820401046208,0.0029656031997929936,N:4587;S:1
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,bovine,sufficient,4588,4588,0,0,N,1.0,1.0,1.0,-0.0,N:4588
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,bovine,sufficient,4588,4588,0,0,I,0.9995640802092415,0.9995640802092415,0.9995640802092415,0.0059311378472289055,I:4586;S:1;T:1
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,bovine,sufficient,4588,4588,0,0,P,1.0,1.0,1.0,-0.0,P:4588
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,bovine,sufficient,4588,4588,0,0,S,0.9993461203138623,0.9993461203138623,0.9993461203138623,0.008460684136600734,G:1;N:2;S:4585
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.9984742807323452,0.9984742807323452,0.9984742807323452,0.01647454677990603,D:7;N:4581
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,bovine,sufficient,4588,4588,0,0,Y,0.988666085440279,0.0,0.0,0.09106571089409518,H:51;S:1;Y:4536
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,bovine,sufficient,4588,4588,0,0,Y,1.0,1.0,1.0,-0.0,Y:4588
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,bovine,sufficient,4588,4588,0,0,P,1.0,1.0,1.0,-0.0,P:4588
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,bovine,sufficient,4588,4588,0,0,V,0.9989102005231038,0.0,0.9989102005231038,0.013955490744361454,A:2;F:1;L:2;V:4583
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,bovine,sufficient,4588,4588,0,0,K,1.0,1.0,1.0,-0.0,K:4588
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,bovine,sufficient,4588,4588,0,0,D,1.0,1.0,1.0,-0.0,D:4588
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,bovine,sufficient,4588,4588,0,0,W,1.0,1.0,1.0,-0.0,W:4588
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,bovine,sufficient,4588,4588,0,0,S,1.0,1.0,1.0,-0.0,S:4588
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,bovine,sufficient,4588,4588,0,0,D,1.0,1.0,1.0,-0.0,D:4588
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.999128160418483,0.999128160418483,0.999128160418483,0.010118322262195598,D:4;N:4584
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,bovine,sufficient,4588,4588,0,0,N,1.0,1.0,1.0,-0.0,N:4588
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,bovine,sufficient,4588,4588,0,0,I,0.9995640802092415,0.9995640802092415,0.9995640802092415,0.0059311378472289055,I:4586;S:1;T:1
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,bovine,sufficient,4588,4588,0,0,S,0.9993461203138623,0.9993461203138623,0.9993461203138623,0.008460684136600734,G:1;N:2;S:4585
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.9984742807323452,0.9984742807323452,0.9984742807323452,0.01647454677990603,D:7;N:4581
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,bovine,sufficient,4588,4588,0,0,G,0.9993461203138623,0.9993461203138623,0.9993461203138623,0.00786022914484758,E:3;G:4585
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.9995640802092415,0.9995640802092415,0.9995640802092415,0.005495218056470404,N:4586;S:2
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,bovine,sufficient,4588,4588,0,0,W,1.0,1.0,1.0,-0.0,W:4588
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,bovine,sufficient,4588,4588,0,0,A,1.0,1.0,1.0,-0.0,A:4588
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,bovine,sufficient,4588,4588,0,0,Y,0.988666085440279,0.0,0.988666085440279,0.09106571089409518,H:51;S:1;Y:4536
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,bovine,sufficient,4588,4588,0,0,Y,1.0,1.0,1.0,-0.0,Y:4588
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,bovine,sufficient,4588,4588,0,0,V,0.9989102005231038,0.0,0.0,0.013955490744361454,A:2;F:1;L:2;V:4583
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,bovine,sufficient,4588,4588,0,0,K,1.0,1.0,0.0,-0.0,K:4588
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,bovine,sufficient,4588,4588,0,0,D,1.0,1.0,1.0,-0.0,D:4588
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,bovine,sufficient,4588,4588,0,0,W,1.0,1.0,1.0,-0.0,W:4588
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,bovine,sufficient,4588,4588,0,0,S,1.0,1.0,1.0,-0.0,S:4588
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,bovine,sufficient,4588,4588,0,0,I,0.9995640802092415,0.9995640802092415,0.9995640802092415,0.0059311378472289055,I:4586;S:1;T:1
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,bovine,sufficient,4588,4588,0,0,E,1.0,1.0,1.0,-0.0,E:4588
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,bovine,sufficient,4588,4588,0,0,R,1.0,1.0,1.0,-0.0,R:4588
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,bovine,sufficient,4588,4588,0,0,Y,1.0,1.0,1.0,-0.0,Y:4588
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,bovine,sufficient,4588,4588,0,0,I,0.9997820401046208,0.9997820401046208,0.9997820401046208,0.0029656031997929936,I:4587;V:1
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,bovine,sufficient,4588,4588,0,0,R,0.9976024411508283,0.9976024411508283,0.9976024411508283,0.024323671459103267,K:11;R:4577
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,bovine,sufficient,4588,4588,0,0,P,1.0,1.0,1.0,-0.0,P:4588
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,bovine,sufficient,4588,4588,0,0,K,0.9642545771578029,0.9642545771578029,0.9642545771578029,0.2243500042071917,E:163;K:4424;Q:1
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,bovine,sufficient,4588,4588,0,0,N,0.9507410636442895,0.9507410636442895,0.0017436791630340018,0.29612285740566674,D:8;N:4362;R:1;S:217
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,bovine,sufficient,4588,4588,0,0,I,0.9995640802092415,0.9995640802092415,0.0,0.005495218056470404,I:4586;T:2
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,feline,sufficient,150,150,0,0,K,1.0,1.0,1.0,-0.0,K:150
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,feline,sufficient,150,150,0,0,D,1.0,1.0,1.0,-0.0,D:150
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,feline,sufficient,150,150,0,0,W,1.0,1.0,1.0,-0.0,W:150
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,feline,sufficient,150,150,0,0,S,1.0,1.0,1.0,-0.0,S:150
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,feline,sufficient,150,150,0,0,P,1.0,1.0,1.0,-0.0,P:150
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,feline,sufficient,150,150,0,0,D,1.0,1.0,1.0,-0.0,D:150
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,feline,sufficient,150,150,0,0,N,0.9933333333333333,0.9933333333333333,0.9933333333333333,0.05777796017013378,D:1;N:149
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,feline,sufficient,150,150,0,0,I,1.0,1.0,1.0,-0.0,I:150
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,feline,sufficient,150,150,0,0,P,1.0,1.0,1.0,-0.0,P:150
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,feline,sufficient,150,150,0,0,S,1.0,1.0,1.0,-0.0,S:150
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,feline,sufficient,150,150,0,0,Y,1.0,0.0,0.0,-0.0,Y:150
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,feline,sufficient,150,150,0,0,Y,1.0,1.0,1.0,-0.0,Y:150
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,feline,sufficient,150,150,0,0,P,1.0,1.0,1.0,-0.0,P:150
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,feline,sufficient,150,150,0,0,V,1.0,0.0,1.0,-0.0,V:150
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,feline,sufficient,150,150,0,0,K,1.0,1.0,1.0,-0.0,K:150
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,feline,sufficient,150,150,0,0,D,1.0,1.0,1.0,-0.0,D:150
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,feline,sufficient,150,150,0,0,W,1.0,1.0,1.0,-0.0,W:150
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,feline,sufficient,150,150,0,0,S,1.0,1.0,1.0,-0.0,S:150
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,feline,sufficient,150,150,0,0,D,1.0,1.0,1.0,-0.0,D:150
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,feline,sufficient,150,150,0,0,N,0.9933333333333333,0.9933333333333333,0.9933333333333333,0.05777796017013378,D:1;N:149
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,feline,sufficient,150,150,0,0,I,1.0,1.0,1.0,-0.0,I:150
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,feline,sufficient,150,150,0,0,S,1.0,1.0,1.0,-0.0,S:150
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,feline,sufficient,150,150,0,0,G,1.0,1.0,1.0,-0.0,G:150
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,1.0,-0.0,N:150
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,feline,sufficient,150,150,0,0,W,1.0,1.0,1.0,-0.0,W:150
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,feline,sufficient,150,150,0,0,A,1.0,1.0,1.0,-0.0,A:150
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,feline,sufficient,150,150,0,0,Y,1.0,0.0,1.0,-0.0,Y:150
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,feline,sufficient,150,150,0,0,Y,1.0,1.0,1.0,-0.0,Y:150
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,feline,sufficient,150,150,0,0,V,1.0,0.0,0.0,-0.0,V:150
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,feline,sufficient,150,150,0,0,K,1.0,1.0,0.0,-0.0,K:150
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,feline,sufficient,150,150,0,0,D,1.0,1.0,1.0,-0.0,D:150
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,feline,sufficient,150,150,0,0,W,1.0,1.0,1.0,-0.0,W:150
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,feline,sufficient,150,150,0,0,S,1.0,1.0,1.0,-0.0,S:150
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,feline,sufficient,150,150,0,0,I,1.0,1.0,1.0,-0.0,I:150
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,feline,sufficient,150,150,0,0,E,1.0,1.0,1.0,-0.0,E:150
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,feline,sufficient,150,150,0,0,Y,1.0,1.0,1.0,-0.0,Y:150
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,feline,sufficient,150,150,0,0,I,1.0,1.0,1.0,-0.0,I:150
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,feline,sufficient,150,150,0,0,R,1.0,1.0,1.0,-0.0,R:150
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,feline,sufficient,150,150,0,0,P,1.0,1.0,1.0,-0.0,P:150
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,feline,sufficient,150,150,0,0,K,1.0,1.0,1.0,-0.0,K:150
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,feline,sufficient,150,150,0,0,N,1.0,1.0,0.0,-0.0,N:150
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,feline,sufficient,150,150,0,0,I,1.0,1.0,0.0,-0.0,I:150
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,human,sufficient,46,46,0,0,K,1.0,1.0,1.0,-0.0,K:46
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,human,sufficient,46,46,0,0,D,1.0,1.0,1.0,-0.0,D:46
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,human,sufficient,46,46,0,0,W,1.0,1.0,1.0,-0.0,W:46
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,human,sufficient,46,46,0,0,S,1.0,1.0,1.0,-0.0,S:46
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,human,sufficient,46,46,0,0,P,1.0,1.0,1.0,-0.0,P:46
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,human,sufficient,46,46,0,0,D,1.0,1.0,1.0,-0.0,D:46
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,human,sufficient,46,46,0,0,I,1.0,1.0,1.0,-0.0,I:46
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,human,sufficient,46,46,0,0,P,1.0,1.0,1.0,-0.0,P:46
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,human,sufficient,46,46,0,0,S,1.0,1.0,1.0,-0.0,S:46
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,human,sufficient,46,46,0,0,Y,1.0,0.0,0.0,-0.0,Y:46
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,human,sufficient,46,46,0,0,Y,1.0,1.0,1.0,-0.0,Y:46
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,human,sufficient,46,46,0,0,P,1.0,1.0,1.0,-0.0,P:46
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,human,sufficient,46,46,0,0,V,1.0,0.0,1.0,-0.0,V:46
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,human,sufficient,46,46,0,0,K,1.0,1.0,1.0,-0.0,K:46
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,human,sufficient,46,46,0,0,D,1.0,1.0,1.0,-0.0,D:46
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,human,sufficient,46,46,0,0,W,1.0,1.0,1.0,-0.0,W:46
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,human,sufficient,46,46,0,0,S,1.0,1.0,1.0,-0.0,S:46
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,human,sufficient,46,46,0,0,D,1.0,1.0,1.0,-0.0,D:46
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,human,sufficient,46,46,0,0,I,1.0,1.0,1.0,-0.0,I:46
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,human,sufficient,46,46,0,0,S,1.0,1.0,1.0,-0.0,S:46
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,human,sufficient,46,46,0,0,G,1.0,1.0,1.0,-0.0,G:46
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,human,sufficient,46,46,0,0,N,1.0,1.0,1.0,-0.0,N:46
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,human,sufficient,46,46,0,0,W,1.0,1.0,1.0,-0.0,W:46
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,human,sufficient,46,46,0,0,A,1.0,1.0,1.0,-0.0,A:46
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,human,sufficient,46,46,0,0,Y,1.0,0.0,1.0,-0.0,Y:46
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,human,sufficient,46,46,0,0,Y,1.0,1.0,1.0,-0.0,Y:46
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,human,sufficient,46,46,0,0,V,1.0,0.0,0.0,-0.0,V:46
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,human,sufficient,46,46,0,0,K,1.0,1.0,0.0,-0.0,K:46
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,human,sufficient,46,46,0,0,D,1.0,1.0,1.0,-0.0,D:46
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,human,sufficient,46,46,0,0,W,1.0,1.0,1.0,-0.0,W:46
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,human,sufficient,46,46,0,0,S,1.0,1.0,1.0,-0.0,S:46
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,human,sufficient,46,46,0,0,I,1.0,1.0,1.0,-0.0,I:46
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,human,sufficient,46,46,0,0,E,1.0,1.0,1.0,-0.0,E:46
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,human,sufficient,46,46,0,0,Y,1.0,1.0,1.0,-0.0,Y:46
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,human,sufficient,46,46,0,0,I,1.0,1.0,1.0,-0.0,I:46
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,human,sufficient,46,46,0,0,R,1.0,1.0,1.0,-0.0,R:46
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,human,sufficient,46,46,0,0,P,1.0,1.0,1.0,-0.0,P:46
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,human,sufficient,46,46,0,0,K,0.9347826086956522,0.9347826086956522,0.9347826086956522,0.34781691357106326,E:3;K:43
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,human,sufficient,46,46,0,0,N,0.9347826086956522,0.9347826086956522,0.0,0.34781691357106326,N:43;S:3
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,human,sufficient,46,45,0,1,I,0.9777777777777777,0.9777777777777777,0.0,0.15374218032876188,I:44;V:1
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,other_mammal,sufficient,167,167,0,0,K,1.0,1.0,1.0,-0.0,K:167
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,other_mammal,sufficient,167,167,0,0,D,1.0,1.0,1.0,-0.0,D:167
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,other_mammal,sufficient,167,167,0,0,W,1.0,1.0,1.0,-0.0,W:167
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,other_mammal,sufficient,167,167,0,0,S,1.0,1.0,1.0,-0.0,S:167
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,other_mammal,sufficient,167,167,0,0,P,1.0,1.0,1.0,-0.0,P:167
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,other_mammal,sufficient,167,167,0,0,D,1.0,1.0,1.0,-0.0,D:167
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,other_mammal,sufficient,167,167,0,0,I,1.0,1.0,1.0,-0.0,I:167
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,other_mammal,sufficient,167,167,0,0,P,1.0,1.0,1.0,-0.0,P:167
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,other_mammal,sufficient,167,167,0,0,S,1.0,1.0,1.0,-0.0,S:167
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,other_mammal,sufficient,167,167,0,0,Y,1.0,0.0,0.0,-0.0,Y:167
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,other_mammal,sufficient,167,167,0,0,Y,1.0,1.0,1.0,-0.0,Y:167
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,other_mammal,sufficient,167,167,0,0,P,1.0,1.0,1.0,-0.0,P:167
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,other_mammal,sufficient,167,167,0,0,V,1.0,0.0,1.0,-0.0,V:167
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,other_mammal,sufficient,167,167,0,0,K,1.0,1.0,1.0,-0.0,K:167
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,other_mammal,sufficient,167,167,0,0,D,1.0,1.0,1.0,-0.0,D:167
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,other_mammal,sufficient,167,167,0,0,W,1.0,1.0,1.0,-0.0,W:167
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,other_mammal,sufficient,167,167,0,0,S,1.0,1.0,1.0,-0.0,S:167
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,other_mammal,sufficient,167,167,0,0,D,1.0,1.0,1.0,-0.0,D:167
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,other_mammal,sufficient,167,167,0,0,I,1.0,1.0,1.0,-0.0,I:167
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,other_mammal,sufficient,167,167,0,0,S,1.0,1.0,1.0,-0.0,S:167
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,other_mammal,sufficient,167,167,0,0,G,1.0,1.0,1.0,-0.0,G:167
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,other_mammal,sufficient,167,167,0,0,N,1.0,1.0,1.0,-0.0,N:167
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,other_mammal,sufficient,167,167,0,0,W,1.0,1.0,1.0,-0.0,W:167
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,other_mammal,sufficient,167,167,0,0,A,1.0,1.0,1.0,-0.0,A:167
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,other_mammal,sufficient,167,167,0,0,Y,1.0,0.0,1.0,-0.0,Y:167
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,other_mammal,sufficient,167,167,0,0,Y,1.0,1.0,1.0,-0.0,Y:167
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,other_mammal,sufficient,167,167,0,0,V,1.0,0.0,0.0,-0.0,V:167
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,other_mammal,sufficient,167,167,0,0,K,1.0,1.0,0.0,-0.0,K:167
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,other_mammal,sufficient,167,167,0,0,D,1.0,1.0,1.0,-0.0,D:167
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,other_mammal,sufficient,167,167,0,0,W,1.0,1.0,1.0,-0.0,W:167
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,other_mammal,sufficient,167,167,0,0,S,1.0,1.0,1.0,-0.0,S:167
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,other_mammal,sufficient,167,167,0,0,I,1.0,1.0,1.0,-0.0,I:167
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,other_mammal,sufficient,167,167,0,0,E,1.0,1.0,1.0,-0.0,E:167
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,other_mammal,sufficient,167,167,0,0,Y,1.0,1.0,1.0,-0.0,Y:167
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,other_mammal,sufficient,167,167,0,0,I,0.9940119760479041,0.9940119760479041,0.9940119760479041,0.05282677388968397,I:166;T:1
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,other_mammal,sufficient,167,167,0,0,R,1.0,1.0,1.0,-0.0,R:167
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,other_mammal,sufficient,167,167,0,0,P,1.0,1.0,1.0,-0.0,P:167
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,other_mammal,sufficient,167,167,0,0,K,0.9401197604790419,0.9401197604790419,0.9401197604790419,0.3269693312473513,E:10;K:157
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,other_mammal,sufficient,167,167,0,0,N,0.9401197604790419,0.9401197604790419,0.0,0.3269693312473513,N:157;S:10
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,other_mammal,sufficient,167,167,0,0,I,0.9820359281437125,0.9820359281437125,0.0,0.12985150050082356,I:164;V:3
+1G01,6Q23,direct N1,118,R,R,125,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+1G01,6Q23,direct N1,119,E,E,126,ea1-N1,unknown,sufficient,112,112,0,0,E,1.0,1.0,1.0,-0.0,E:112
+1G01,6Q23,direct N1,150,K,K,158,ea1-N1,unknown,sufficient,112,112,0,0,K,1.0,1.0,1.0,-0.0,K:112
+1G01,6Q23,direct N1,151,D,D,159,ea1-N1,unknown,sufficient,112,112,0,0,D,1.0,1.0,1.0,-0.0,D:112
+1G01,6Q23,direct N1,152,R,R,160,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+1G01,6Q23,direct N1,156,R,R,164,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+1G01,6Q23,direct N1,178,W,W,187,ea1-N1,unknown,sufficient,112,112,0,0,W,1.0,1.0,1.0,-0.0,W:112
+1G01,6Q23,direct N1,179,S,S,188,ea1-N1,unknown,sufficient,112,112,0,0,S,1.0,1.0,1.0,-0.0,S:112
+1G01,6Q23,direct N1,197,P,P,206,ea1-N1,unknown,sufficient,112,112,0,0,P,1.0,1.0,1.0,-0.0,P:112
+1G01,6Q23,direct N1,198,D,D,207,ea1-N1,unknown,sufficient,112,112,0,0,D,1.0,1.0,1.0,-0.0,D:112
+1G01,6Q23,direct N1,199,N,N,208,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+1G01,6Q23,direct N1,220,N,N,232,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+1G01,6Q23,direct N1,221,N,N,233,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+1G01,6Q23,direct N1,222,I,I,234,ea1-N1,unknown,sufficient,112,112,0,0,I,1.0,1.0,1.0,-0.0,I:112
+1G01,6Q23,direct N1,224,R,R,236,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+1G01,6Q23,direct N1,227,E,E,239,ea1-N1,unknown,sufficient,112,112,0,0,E,1.0,1.0,1.0,-0.0,E:112
+1G01,6Q23,direct N1,245,P,P,257,ea1-N1,unknown,sufficient,112,112,0,0,P,1.0,1.0,1.0,-0.0,P:112
+1G01,6Q23,direct N1,246,S,S,258,ea1-N1,unknown,sufficient,112,112,0,0,S,0.9910714285714286,0.9910714285714286,0.9910714285714286,0.07360348308562405,N:1;S:111
+1G01,6Q23,direct N1,247,N,N,259,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+1G01,6Q23,direct N1,276,E,E,288,ea1-N1,unknown,sufficient,112,112,0,0,E,1.0,1.0,1.0,-0.0,E:112
+1G01,6Q23,direct N1,277,E,E,289,ea1-N1,unknown,sufficient,112,112,0,0,E,0.9910714285714286,0.9910714285714286,0.9910714285714286,0.07360348308562405,E:111;G:1
+1G01,6Q23,direct N1,347,N,N,361,ea1-N1,unknown,sufficient,112,112,0,0,Y,1.0,0.0,0.0,-0.0,Y:112
+1G01,6Q23,direct N1,371,R,R,385,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+1G01,6Q23,direct N1,406,Y,Y,419,ea1-N1,unknown,sufficient,112,112,0,0,Y,1.0,1.0,1.0,-0.0,Y:112
+1G01,6Q23,direct N1,431,P,P,448,ea1-N1,unknown,sufficient,112,112,0,0,P,1.0,1.0,1.0,-0.0,P:112
+FNI9,9NJ2,direct N1,118,R,R,125,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+FNI9,9NJ2,direct N1,149,I,V,157,ea1-N1,unknown,sufficient,112,112,0,0,V,0.9910714285714286,0.008928571428571428,0.9910714285714286,0.07360348308562405,I:1;V:111
+FNI9,9NJ2,direct N1,150,K,K,158,ea1-N1,unknown,sufficient,112,112,0,0,K,1.0,1.0,1.0,-0.0,K:112
+FNI9,9NJ2,direct N1,151,D,D,159,ea1-N1,unknown,sufficient,112,112,0,0,D,1.0,1.0,1.0,-0.0,D:112
+FNI9,9NJ2,direct N1,152,R,R,160,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+FNI9,9NJ2,direct N1,178,W,W,187,ea1-N1,unknown,sufficient,112,112,0,0,W,1.0,1.0,1.0,-0.0,W:112
+FNI9,9NJ2,direct N1,179,S,S,188,ea1-N1,unknown,sufficient,112,112,0,0,S,1.0,1.0,1.0,-0.0,S:112
+FNI9,9NJ2,direct N1,198,D,D,207,ea1-N1,unknown,sufficient,112,112,0,0,D,1.0,1.0,1.0,-0.0,D:112
+FNI9,9NJ2,direct N1,199,N,N,208,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+FNI9,9NJ2,direct N1,221,N,N,233,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+FNI9,9NJ2,direct N1,222,I,I,234,ea1-N1,unknown,sufficient,112,112,0,0,I,1.0,1.0,1.0,-0.0,I:112
+FNI9,9NJ2,direct N1,227,E,E,239,ea1-N1,unknown,sufficient,112,112,0,0,E,1.0,1.0,1.0,-0.0,E:112
+FNI9,9NJ2,direct N1,246,S,S,258,ea1-N1,unknown,sufficient,112,112,0,0,S,0.9910714285714286,0.9910714285714286,0.9910714285714286,0.07360348308562405,N:1;S:111
+FNI9,9NJ2,direct N1,247,N,N,259,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+FNI9,9NJ2,direct N1,248,G,G,260,ea1-N1,unknown,sufficient,112,112,0,0,G,1.0,1.0,1.0,-0.0,G:112
+FNI9,9NJ2,direct N1,292,R,R,304,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+FNI9,9NJ2,direct N1,294,N,N,306,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,1.0,-0.0,N:112
+FNI9,9NJ2,direct N1,295,W,W,308,ea1-N1,unknown,sufficient,112,112,0,0,W,1.0,1.0,1.0,-0.0,W:112
+FNI9,9NJ2,direct N1,346,A,A,360,ea1-N1,unknown,sufficient,112,112,0,0,A,1.0,1.0,1.0,-0.0,A:112
+FNI9,9NJ2,direct N1,347,N,Y,361,ea1-N1,unknown,sufficient,112,112,0,0,Y,1.0,0.0,1.0,-0.0,Y:112
+FNI9,9NJ2,direct N1,371,R,R,385,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+FNI9,9NJ2,direct N1,406,Y,Y,419,ea1-N1,unknown,sufficient,112,112,0,0,Y,1.0,1.0,1.0,-0.0,Y:112
+Z2B3,6LXJ,transferred from N9,118,R,R,125,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+Z2B3,6LXJ,transferred from N9,149,I,I,157,ea1-N1,unknown,sufficient,112,112,0,0,V,0.9910714285714286,0.008928571428571428,0.008928571428571428,0.07360348308562405,I:1;V:111
+Z2B3,6LXJ,transferred from N9,150,K,H,158,ea1-N1,unknown,sufficient,112,112,0,0,K,1.0,1.0,0.0,-0.0,K:112
+Z2B3,6LXJ,transferred from N9,151,D,D,159,ea1-N1,unknown,sufficient,112,112,0,0,D,1.0,1.0,1.0,-0.0,D:112
+Z2B3,6LXJ,transferred from N9,152,R,R,160,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+Z2B3,6LXJ,transferred from N9,178,W,W,187,ea1-N1,unknown,sufficient,112,112,0,0,W,1.0,1.0,1.0,-0.0,W:112
+Z2B3,6LXJ,transferred from N9,179,S,S,188,ea1-N1,unknown,sufficient,112,112,0,0,S,1.0,1.0,1.0,-0.0,S:112
+Z2B3,6LXJ,transferred from N9,222,I,I,234,ea1-N1,unknown,sufficient,112,112,0,0,I,1.0,1.0,1.0,-0.0,I:112
+Z2B3,6LXJ,transferred from N9,227,E,E,239,ea1-N1,unknown,sufficient,112,112,0,0,E,1.0,1.0,1.0,-0.0,E:112
+Z2B3,6LXJ,transferred from N9,292,R,R,304,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+Z2B3,6LXJ,transferred from N9,371,R,R,385,ea1-N1,unknown,sufficient,112,112,0,0,R,1.0,1.0,1.0,-0.0,R:112
+Z2B3,6LXJ,transferred from N9,406,Y,Y,419,ea1-N1,unknown,sufficient,112,112,0,0,Y,1.0,1.0,1.0,-0.0,Y:112
+Z2B3,6LXJ,transferred from N9,427,I,I,444,ea1-N1,unknown,sufficient,112,112,0,0,I,1.0,1.0,1.0,-0.0,I:112
+Z2B3,6LXJ,transferred from N9,430,R,R,447,ea1-N1,unknown,sufficient,112,112,0,0,R,0.9821428571428571,0.9821428571428571,0.9821428571428571,0.1292337748458849,G:2;R:110
+Z2B3,6LXJ,transferred from N9,431,P,P,448,ea1-N1,unknown,sufficient,112,112,0,0,P,1.0,1.0,1.0,-0.0,P:112
+Z2B3,6LXJ,transferred from N9,432,K,K,449,ea1-N1,unknown,sufficient,112,112,0,0,K,1.0,1.0,1.0,-0.0,K:112
+Z2B3,6LXJ,transferred from N9,435,N,D,452,ea1-N1,unknown,sufficient,112,112,0,0,N,1.0,1.0,0.0,-0.0,N:112
+Z2B3,6LXJ,transferred from N9,437,I,W,454,ea1-N1,unknown,sufficient,112,112,0,0,I,0.8928571428571429,0.8928571428571429,0.0,0.49123734182433315,I:100;V:12

@@ -1,0 +1,4 @@
+n_D18_tips,D18_monophyletic,D18_MRCA_aa271,D18_parent_aa271,n_sister_tips_in_parent_clade,sister_tips_S271_count,sister_top_genotypes,dataset_tag
+200,False,S,S,222,213,"{'D1.1': 127, 'D1.9': 21, 'D1.7': 18, 'D1.15': 14, 'D1.10': 10}",am4N1_TrackA_strat_s101
+200,False,S,S,229,224,"{'D1.1': 134, 'D1.9': 22, 'D1.7': 19, 'D1.15': 16, 'D1.14': 13}",am4N1_TrackA_strat_s2026
+200,False,S,S,160,148,"{'D1.1': 66, 'D1.9': 26, 'D1.15': 19, 'D1.7': 11, 'D1.10': 11}",am4N1_TrackA_strat_s42

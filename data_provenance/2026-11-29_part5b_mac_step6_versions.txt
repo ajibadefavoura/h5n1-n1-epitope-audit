@@ -1,0 +1,8 @@
+Local M1 Mac (Step 6 Trees) Live Environment
+============================================
+IQ-TREE version 3.1.4 for MacOS ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Usage for FastTree version 2.2.0 Double precision:
+  FastTree protein_alignment > tree
+Python 3.12.16
+Biopython 1.88, pandas 3.1.1, openpyxl 3.1.5

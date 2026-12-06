@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "H5N1 Neuraminidase (N1) Epitope Conservation, Glycan Shielding, and Phylogenetic Audit"
+authors:
+  - family-names: "Ajibade"
+    given-names: "Favour Akinfemi"
+    affiliation: "Department of Microbiology and Molecular Genetics, Robert Larner, M.D. College of Medicine, University of Vermont"
+    orcid: "https://orcid.org/0009-0007-0461-8229"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"

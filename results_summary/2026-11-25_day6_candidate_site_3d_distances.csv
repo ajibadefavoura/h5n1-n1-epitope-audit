@@ -1,0 +1,9 @@
+site_label,canonical_6Q23_number,antibody,source_pdb,source_residue_number,source_resname,min_heavy_dist_to_fab_A,ca_dist_to_fab_A,ca_dist_to_nearest_footprint_ca_A
+N143_K143N,143,1G01,6Q23,143,LYS,14.5,16.4,14.83
+N146_native,146,1G01,6Q23,146,ASN,10.26,12.42,9.46
+N269_am4N1,269,1G01,6Q23,269,ASN,14.49,16.27,15.2
+S364N_EM2E01_bench,367,1G01,6Q23,367,SER,10.71,12.1,6.48
+N143_K143N,143,FNI9,9NJ2,143,LYS,16.2,18.2,13.75
+N146_native,146,FNI9,9NJ2,146,ASN,11.38,12.62,8.35
+N269_am4N1,269,FNI9,9NJ2,270,ASP,15.06,15.79,14.65
+S364N_EM2E01_bench,367,FNI9,9NJ2,364,SER,11.87,13.76,6.61

@@ -1,0 +1,11 @@
+counting_unit,group_type,group,n_total,n_N269_pos,pct_N269_pos,n_K143N,pct_K143N
+raw_protein_records,lineage,ea1-N1,6836,2,0.03,2,0.029
+raw_protein_records,lineage,am4N1,7504,4581,61.05,84,1.119
+raw_protein_records,genotype,B3.13,5327,1,0.02,0,0.0
+raw_protein_records,genotype,D1.1,6439,3639,56.51,76,1.18
+raw_protein_records,genotype,D1.8,461,436,94.58,5,1.085
+deduplicated_unique_isolates,lineage,ea1-N1,6401,2,0.03,2,0.031
+deduplicated_unique_isolates,lineage,am4N1,7062,4220,59.76,83,1.175
+deduplicated_unique_isolates,genotype,B3.13,4937,1,0.02,0,0.0
+deduplicated_unique_isolates,genotype,D1.1,6068,3337,54.99,76,1.252
+deduplicated_unique_isolates,genotype,D1.8,437,413,94.51,5,1.144

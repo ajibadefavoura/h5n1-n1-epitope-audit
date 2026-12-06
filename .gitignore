@@ -1,0 +1,13 @@
+.DS_Store
+._*
+.Rhistory
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.bak
+*.bak_*
+.ipynb_checkpoints/
+_pymol_staging/
+validation_tests/
+scored_output/
